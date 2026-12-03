@@ -34,24 +34,25 @@ const SIDEWAYS = [[1, 0], [-1, 0]];
 const STRAIGHT = [[1, -2]];
 
 /**
- * Basic moves. A piece type is a bitmask over these. Each entry lists
+ * Basic moves. A piece type is a bitmask over these. Each entry has a short
+ * label, a sentence, and lists
  * [dq, dr] offsets for White, whether the move slides (repeats until
  * blocked) and whether it is a hop (needs a piece of either colour on the
  * neighbouring cell it passes over). Every move can capture by landing on an
  * enemy piece.
  */
 export const ATOMS = [
-  { key: 'step', text: 'one step to any neighbouring cell', offsets: HEX_DIRS, slide: false },
-  { key: 'ahead', text: 'one step to either cell ahead', offsets: AHEAD, slide: false },
-  { key: 'side', text: 'one step sideways', offsets: SIDEWAYS, slide: false },
-  { key: 'diag', text: 'one diagonal step (between two neighbouring cells)', offsets: HEX_DIAGS, slide: false },
-  { key: 'straight', text: 'one diagonal step straight ahead', offsets: STRAIGHT, slide: false },
-  { key: 'line', text: 'slides any distance along the six lines', offsets: HEX_DIRS, slide: true },
-  { key: 'diagline', text: 'slides any distance along the six diagonals', offsets: HEX_DIAGS, slide: true },
-  { key: 'jump', text: 'a jump: two cells in one direction and one to the side, over any piece', offsets: JUMPS, slide: false },
-  { key: 'hop', text: 'a hop over a neighbouring piece (either colour) to the cell right behind it',
+  { key: 'step', label: 'Step', text: 'one step to any neighbouring cell', offsets: HEX_DIRS, slide: false },
+  { key: 'ahead', label: 'Step ahead', text: 'one step to either cell ahead', offsets: AHEAD, slide: false },
+  { key: 'side', label: 'Step sideways', text: 'one step sideways', offsets: SIDEWAYS, slide: false },
+  { key: 'diag', label: 'Diagonal step', text: 'one diagonal step (between two neighbouring cells)', offsets: HEX_DIAGS, slide: false },
+  { key: 'straight', label: 'Diagonal ahead', text: 'one diagonal step straight ahead', offsets: STRAIGHT, slide: false },
+  { key: 'line', label: 'Slide on lines', text: 'slides any distance along the six lines', offsets: HEX_DIRS, slide: true },
+  { key: 'diagline', label: 'Slide on diagonals', text: 'slides any distance along the six diagonals', offsets: HEX_DIAGS, slide: true },
+  { key: 'jump', label: 'Jump', text: 'a jump: two cells in one direction and one to the side, over any piece', offsets: JUMPS, slide: false },
+  { key: 'hop', label: 'Hop', text: 'a hop over a neighbouring piece (either colour) to the cell right behind it',
     offsets: HEX_DIRS.map(([q, r]) => [2 * q, 2 * r]), slide: false, hop: true },
-  { key: 'back', text: 'one step to either cell behind', offsets: BEHIND, slide: false },
+  { key: 'back', label: 'Step back', text: 'one step to either cell behind', offsets: BEHIND, slide: false },
 ];
 export const FULL_MASK = (1 << ATOMS.length) - 1;
 export const ROLES = ['soldier', 'captain', 'scout'];

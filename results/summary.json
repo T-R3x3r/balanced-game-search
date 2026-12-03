@@ -1,0 +1,1853 @@
+{
+ "ruleSetsScreened": 272,
+ "population": 48,
+ "keep": 12,
+ "children": 32,
+ "generations": [
+  {
+   "gen": 0,
+   "screened": 48,
+   "points": [
+    {
+     "id": "r4-leader-s118-c085-x024",
+     "score": 1.246,
+     "error": 1
+    },
+    {
+     "id": "r4-leader-s010-c02c-x188",
+     "score": 1.21,
+     "error": 10
+    },
+    {
+     "id": "r4-leader-s100-c08c-x214",
+     "score": 1.209,
+     "error": 7.5
+    },
+    {
+     "id": "r3-edge-s001-c210-x108",
+     "score": 1.179,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s040-c128-x00b",
+     "score": 1.163,
+     "error": 9.5
+    },
+    {
+     "id": "r4-leader-s114-c021-x048",
+     "score": 1.135,
+     "error": 3
+    },
+    {
+     "id": "r4-edge-s080-c284-x20a",
+     "score": 1.13,
+     "error": 14
+    },
+    {
+     "id": "r4-leader-s010-c022-x109",
+     "score": 1.057,
+     "error": 6
+    },
+    {
+     "id": "r3-leader-s109-c100-x080",
+     "score": 1.039,
+     "error": 9
+    },
+    {
+     "id": "r4-leader-s094-c108-x208",
+     "score": 1.005,
+     "error": 11
+    },
+    {
+     "id": "r4-leader-s121-c250-x188",
+     "score": 1.004,
+     "error": 11
+    },
+    {
+     "id": "r3-edge-s104-c100-x020",
+     "score": 0.99,
+     "error": 12
+    },
+    {
+     "id": "r4-leader-s102-c190-x004",
+     "score": 0.989,
+     "error": 9
+    },
+    {
+     "id": "r4-leader-s01a-c010-x200",
+     "score": 0.988,
+     "error": 3.7
+    },
+    {
+     "id": "r3-edge-s218-c080-x08c",
+     "score": 0.983,
+     "error": 16
+    },
+    {
+     "id": "r4-leader-s040-c020-x180",
+     "score": 0.975,
+     "error": 11
+    },
+    {
+     "id": "r4-leader-s002-c300-x082",
+     "score": 0.944,
+     "error": 9.5
+    },
+    {
+     "id": "r4-leader-s031-c148-x018",
+     "score": 0.879,
+     "error": 15
+    },
+    {
+     "id": "r3-edge-s10c-c081-x081",
+     "score": 0.853,
+     "error": 22
+    },
+    {
+     "id": "r3-leader-s020-c110-x004",
+     "score": 0.832,
+     "error": 13
+    },
+    {
+     "id": "r4-leader-s380-c120-x050",
+     "score": 0.798,
+     "error": 15.5
+    },
+    {
+     "id": "r3-leader-s200-c320-x100",
+     "score": 0.695,
+     "error": 22.5
+    },
+    {
+     "id": "r4-leader-s320-c019-x100",
+     "score": 0.683,
+     "error": 19
+    },
+    {
+     "id": "r4-leader-s001-c001-x080",
+     "score": 0.615,
+     "error": 17.5
+    },
+    {
+     "id": "r4-leader-s0d0-c082-x092",
+     "score": 0.594,
+     "error": 26
+    },
+    {
+     "id": "r3-leader-s280-c004-x180",
+     "score": 0.575,
+     "error": 18.5
+    },
+    {
+     "id": "r4-leader-s061-c111-x00a",
+     "score": 0.52,
+     "error": 30
+    },
+    {
+     "id": "r3-edge-s01a-c302-x200",
+     "score": 0.46,
+     "error": 34
+    },
+    {
+     "id": "r3-edge-s300-c280-x1a0",
+     "score": 0.455,
+     "error": 24
+    },
+    {
+     "id": "r3-leader-s081-c102-x008",
+     "score": 0.368,
+     "error": 34
+    },
+    {
+     "id": "r4-edge-s200-c082-x100",
+     "score": 0.325,
+     "error": 25
+    },
+    {
+     "id": "r3-leader-s020-c200-x0e0",
+     "score": 0.297,
+     "error": 32
+    },
+    {
+     "id": "r3-leader-s040-c018-x002",
+     "score": 0.111,
+     "error": 21
+    },
+    {
+     "id": "r4-edge-s041-c180-x080",
+     "score": 0.063,
+     "error": 47
+    },
+    {
+     "id": "r3-edge-s081-c002-x025",
+     "score": -0.075,
+     "error": 39.2
+    },
+    {
+     "id": "r4-edge-s340-c080-x001",
+     "score": -0.27,
+     "error": 46
+    },
+    {
+     "id": "r3-leader-s200-c080-x010",
+     "score": -0.423,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s242-c008-x008",
+     "score": -0.452,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s1c0-c030-x010",
+     "score": -0.515,
+     "error": 48
+    },
+    {
+     "id": "r4-edge-s082-c241-x20a",
+     "score": -0.77,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s008-c044-x008",
+     "score": -0.77,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s024-c040-x102",
+     "score": -0.77,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s010-c028-x244",
+     "score": -0.78,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s101-c0c8-x0a4",
+     "score": -0.78,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s008-c016-x040",
+     "score": -0.78,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s068-c200-x244",
+     "score": -0.78,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s240-c007-x041",
+     "score": -0.78,
+     "error": 50
+    },
+    {
+     "id": "r3-leader-s102-c040-x2a0",
+     "score": -0.79,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r4-leader-s118-c085-x024",
+    "cells": 61,
+    "goal": "Capture the Leader",
+    "pieces": {
+     "soldier": [
+      "Diagonal step",
+      "Diagonal ahead",
+      "Hop"
+     ],
+     "captain": [
+      "Step",
+      "Step sideways",
+      "Jump"
+     ],
+     "scout": [
+      "Step sideways",
+      "Slide on lines"
+     ]
+    },
+    "score": 1.246,
+    "error": 1,
+    "drawRate": 27,
+    "skill": 100
+   },
+   "changes": null
+  },
+  {
+   "gen": 1,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r3-edge-s001-c210-x109",
+     "score": 1.442,
+     "error": 2
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x188",
+     "score": 1.423,
+     "error": 4
+    },
+    {
+     "id": "r3-edge-s001-c010-x108",
+     "score": 1.399,
+     "error": 3.5
+    },
+    {
+     "id": "r4-edge-s118-c085-x024",
+     "score": 1.361,
+     "error": 4
+    },
+    {
+     "id": "r3-leader-s118-c085-x024",
+     "score": 1.265,
+     "error": 6.3
+    },
+    {
+     "id": "r4-leader-s010-c02c-x109",
+     "score": 1.264,
+     "error": 6
+    },
+    {
+     "id": "r4-leader-s010-c022-x129",
+     "score": 1.259,
+     "error": 9.5
+    },
+    {
+     "id": "r4-edge-s001-c210-x108",
+     "score": 1.245,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s118-c128-x024",
+     "score": 1.237,
+     "error": 10
+    },
+    {
+     "id": "r4-leader-s010-c08c-x214",
+     "score": 1.2,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s080-c284-x20a",
+     "score": 1.149,
+     "error": 3.7
+    },
+    {
+     "id": "r3-leader-s109-c100-x00b",
+     "score": 1.125,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s102-c08c-x214",
+     "score": 1.111,
+     "error": 6
+    },
+    {
+     "id": "r4-leader-s001-c02c-x188",
+     "score": 1.064,
+     "error": 10
+    },
+    {
+     "id": "r4-leader-s090-c02c-x188",
+     "score": 1.059,
+     "error": 15
+    },
+    {
+     "id": "r3-leader-s109-c100-x082",
+     "score": 1.024,
+     "error": 9
+    },
+    {
+     "id": "r3-leader-s121-c100-x188",
+     "score": 1.001,
+     "error": 12.9
+    },
+    {
+     "id": "r4-leader-s109-c100-x080",
+     "score": 0.954,
+     "error": 5.5
+    },
+    {
+     "id": "r4-leader-s118-c021-x048",
+     "score": 0.946,
+     "error": 6.3
+    },
+    {
+     "id": "r4-leader-s100-c08c-x00b",
+     "score": 0.94,
+     "error": 15
+    },
+    {
+     "id": "r4-leader-s014-c022-x109",
+     "score": 0.904,
+     "error": 11
+    },
+    {
+     "id": "r3-leader-s040-c128-x00b",
+     "score": 0.88,
+     "error": 20
+    },
+    {
+     "id": "r3-leader-s094-c108-x108",
+     "score": 0.804,
+     "error": 21.5
+    },
+    {
+     "id": "r4-leader-s0d4-c10c-x208",
+     "score": 0.717,
+     "error": 23.5
+    },
+    {
+     "id": "r3-leader-s104-c100-x208",
+     "score": 0.677,
+     "error": 2
+    },
+    {
+     "id": "r4-leader-s114-c021-x04c",
+     "score": 0.428,
+     "error": 26.5
+    },
+    {
+     "id": "r4-leader-s114-c001-x048",
+     "score": 0.416,
+     "error": 2
+    },
+    {
+     "id": "r3-edge-s109-c100-x080",
+     "score": 0.414,
+     "error": 35
+    },
+    {
+     "id": "r3-edge-s080-c28c-x20a",
+     "score": -0.094,
+     "error": 35
+    },
+    {
+     "id": "r3-edge-s104-c100-x080",
+     "score": -0.515,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s021-c250-x188",
+     "score": -0.77,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s114-c021-x068",
+     "score": -0.78,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r3-edge-s001-c210-x109",
+    "cells": 37,
+    "goal": "Reach the far edge",
+    "pieces": {
+     "soldier": [
+      "Step"
+     ],
+     "captain": [
+      "Diagonal ahead",
+      "Step back"
+     ],
+     "scout": [
+      "Step",
+      "Diagonal step",
+      "Hop"
+     ]
+    },
+    "score": 1.442,
+    "error": 2,
+    "drawRate": 6.6,
+    "skill": 96.3
+   },
+   "changes": [
+    "Board: 61 → 37 cells",
+    "Goal: Capture the Leader → Reach the far edge",
+    "Soldier: + Step, − Diagonal step, − Diagonal ahead, − Hop",
+    "Captain: + Diagonal ahead, + Step back, − Step, − Step sideways, − Jump",
+    "Scout: + Step, + Diagonal step, + Hop, − Step sideways, − Slide on lines"
+   ]
+  },
+  {
+   "gen": 2,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r4-leader-s010-c0ac-x18c",
+     "score": 1.446,
+     "error": 3.7
+    },
+    {
+     "id": "r4-leader-s118-c02c-x024",
+     "score": 1.443,
+     "error": 1
+    },
+    {
+     "id": "r3-edge-s001-c010-x10a",
+     "score": 1.43,
+     "error": 3.3
+    },
+    {
+     "id": "r4-edge-s118-c005-x024",
+     "score": 1.423,
+     "error": 5.5
+    },
+    {
+     "id": "r4-edge-s118-c095-x0a4",
+     "score": 1.365,
+     "error": 7.5
+    },
+    {
+     "id": "r4-leader-s010-c02c-x108",
+     "score": 1.363,
+     "error": 6.3
+    },
+    {
+     "id": "r4-edge-s118-c285-x024",
+     "score": 1.316,
+     "error": 6.7
+    },
+    {
+     "id": "r4-leader-s100-c08c-x024",
+     "score": 1.313,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s010-c002-x129",
+     "score": 1.292,
+     "error": 9
+    },
+    {
+     "id": "r4-edge-s001-c210-x10a",
+     "score": 1.279,
+     "error": 9
+    },
+    {
+     "id": "r4-edge-s11c-c085-x024",
+     "score": 1.268,
+     "error": 9.2
+    },
+    {
+     "id": "r4-edge-s118-c128-x024",
+     "score": 1.247,
+     "error": 9
+    },
+    {
+     "id": "r4-leader-s118-c08c-x024",
+     "score": 1.242,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s318-c085-x124",
+     "score": 1.2,
+     "error": 2
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x1a9",
+     "score": 1.192,
+     "error": 10
+    },
+    {
+     "id": "r4-leader-s010-c022-x024",
+     "score": 1.192,
+     "error": 4.5
+    },
+    {
+     "id": "r4-leader-s010-c0a8-x188",
+     "score": 1.191,
+     "error": 11
+    },
+    {
+     "id": "r4-leader-s018-c085-x024",
+     "score": 1.182,
+     "error": 4.6
+    },
+    {
+     "id": "r4-leader-s100-c08c-x314",
+     "score": 1.175,
+     "error": 7.9
+    },
+    {
+     "id": "r4-leader-s118-c285-x025",
+     "score": 1.134,
+     "error": 2
+    },
+    {
+     "id": "r4-leader-s050-c02c-x109",
+     "score": 1.11,
+     "error": 8
+    },
+    {
+     "id": "r4-edge-s100-c00c-x214",
+     "score": 1.035,
+     "error": 13
+    },
+    {
+     "id": "r3-leader-s010-c085-x024",
+     "score": 0.886,
+     "error": 15
+    },
+    {
+     "id": "r4-edge-s010-c010-x188",
+     "score": 0.599,
+     "error": 19.5
+    },
+    {
+     "id": "r3-edge-s001-c090-x108",
+     "score": 0.593,
+     "error": 14
+    },
+    {
+     "id": "r4-leader-s100-c08c-x244",
+     "score": 0.542,
+     "error": 27
+    },
+    {
+     "id": "r4-edge-s010-c02c-x188",
+     "score": 0.53,
+     "error": 34
+    },
+    {
+     "id": "r4-leader-s138-c085-x024",
+     "score": 0.462,
+     "error": 33
+    },
+    {
+     "id": "r3-leader-s180-c08c-x214",
+     "score": 0.258,
+     "error": 23
+    },
+    {
+     "id": "r3-edge-s011-c210-x109",
+     "score": 0.194,
+     "error": 35
+    },
+    {
+     "id": "r3-edge-s001-c290-x109",
+     "score": 0.056,
+     "error": 30
+    },
+    {
+     "id": "r4-edge-s158-c085-x024",
+     "score": -0.075,
+     "error": 42
+    }
+   ],
+   "best": {
+    "id": "r4-leader-s010-c0ac-x18c",
+    "cells": 61,
+    "goal": "Capture the Leader",
+    "pieces": {
+     "soldier": [
+      "Diagonal ahead"
+     ],
+     "captain": [
+      "Step sideways",
+      "Diagonal step",
+      "Slide on lines",
+      "Jump"
+     ],
+     "scout": [
+      "Step sideways",
+      "Diagonal step",
+      "Jump",
+      "Hop"
+     ]
+    },
+    "score": 1.446,
+    "error": 3.7,
+    "drawRate": 2.4,
+    "skill": 97.5
+   },
+   "changes": [
+    "Board: 37 → 61 cells",
+    "Goal: Reach the far edge → Capture the Leader",
+    "Soldier: + Diagonal ahead, − Step",
+    "Captain: + Step sideways, + Diagonal step, + Slide on lines, + Jump, − Diagonal ahead, − Step back",
+    "Scout: + Step sideways, + Jump, − Step"
+   ]
+  },
+  {
+   "gen": 3,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r4-edge-s118-c09d-x0b4",
+     "score": 1.448,
+     "error": 4
+    },
+    {
+     "id": "r4-leader-s010-c2ac-x18c",
+     "score": 1.437,
+     "error": 4.2
+    },
+    {
+     "id": "r3-leader-s118-c12c-x024",
+     "score": 1.433,
+     "error": 4
+    },
+    {
+     "id": "r3-leader-s010-c0ac-x18c",
+     "score": 1.407,
+     "error": 3
+    },
+    {
+     "id": "r4-edge-s010-c095-x18c",
+     "score": 1.384,
+     "error": 3.3
+    },
+    {
+     "id": "r4-edge-s001-c02c-x024",
+     "score": 1.365,
+     "error": 7
+    },
+    {
+     "id": "r4-leader-s010-c02c-x118",
+     "score": 1.33,
+     "error": 6.5
+    },
+    {
+     "id": "r4-leader-s110-c0ac-x188",
+     "score": 1.324,
+     "error": 6
+    },
+    {
+     "id": "r4-leader-s010-c12c-x108",
+     "score": 1.32,
+     "error": 6.5
+    },
+    {
+     "id": "r4-leader-s118-c095-x0a4",
+     "score": 1.316,
+     "error": 5.8
+    },
+    {
+     "id": "r4-leader-s108-c02c-x024",
+     "score": 1.309,
+     "error": 6.5
+    },
+    {
+     "id": "r3-edge-s001-c210-x009",
+     "score": 1.301,
+     "error": 7
+    },
+    {
+     "id": "r4-edge-s010-c0ac-x0a4",
+     "score": 1.148,
+     "error": 10.5
+    },
+    {
+     "id": "r4-leader-s100-c0ac-x024",
+     "score": 1.14,
+     "error": 12.5
+    },
+    {
+     "id": "r4-leader-s011-c0ac-x188",
+     "score": 1.138,
+     "error": 12
+    },
+    {
+     "id": "r4-leader-s050-c0ac-x188",
+     "score": 1.123,
+     "error": 13
+    },
+    {
+     "id": "r4-leader-s104-c08c-x026",
+     "score": 1.121,
+     "error": 4.5
+    },
+    {
+     "id": "r4-leader-s118-c00c-x024",
+     "score": 1.106,
+     "error": 2.5
+    },
+    {
+     "id": "r4-edge-s118-c005-x109",
+     "score": 1.018,
+     "error": 17
+    },
+    {
+     "id": "r4-leader-s010-c010-x10a",
+     "score": 1.015,
+     "error": 6.5
+    },
+    {
+     "id": "r3-leader-s001-c210-x024",
+     "score": 0.978,
+     "error": 6.5
+    },
+    {
+     "id": "r4-leader-s118-c010-x108",
+     "score": 0.829,
+     "error": 2.5
+    },
+    {
+     "id": "r4-leader-s138-c0ac-x024",
+     "score": 0.719,
+     "error": 26
+    },
+    {
+     "id": "r4-leader-s120-c08c-x024",
+     "score": 0.623,
+     "error": 23.5
+    },
+    {
+     "id": "r3-edge-s001-c010-x18a",
+     "score": 0.548,
+     "error": 23
+    },
+    {
+     "id": "r4-edge-s100-c08c-x024",
+     "score": 0.51,
+     "error": 18
+    },
+    {
+     "id": "r4-edge-s001-c010-x0a4",
+     "score": 0.427,
+     "error": 38
+    },
+    {
+     "id": "r3-edge-s118-c02c-x108",
+     "score": 0.393,
+     "error": 30
+    },
+    {
+     "id": "r4-edge-s138-c005-x024",
+     "score": -0.118,
+     "error": 43
+    },
+    {
+     "id": "r3-leader-s100-c08d-x024",
+     "score": -0.421,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s081-c010-x108",
+     "score": -0.552,
+     "error": 50
+    },
+    {
+     "id": "r4-edge-s118-c0d5-x0a4",
+     "score": -0.77,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r4-edge-s118-c09d-x0b4",
+    "cells": 61,
+    "goal": "Reach the far edge",
+    "pieces": {
+     "soldier": [
+      "Diagonal step",
+      "Diagonal ahead",
+      "Hop"
+     ],
+     "captain": [
+      "Step",
+      "Step sideways",
+      "Diagonal step",
+      "Diagonal ahead",
+      "Jump"
+     ],
+     "scout": [
+      "Step sideways",
+      "Diagonal ahead",
+      "Slide on lines",
+      "Jump"
+     ]
+    },
+    "score": 1.448,
+    "error": 4,
+    "drawRate": 1.6,
+    "skill": 97.5
+   },
+   "changes": [
+    "Goal: Capture the Leader → Reach the far edge",
+    "Soldier: + Diagonal step, + Hop",
+    "Captain: + Step, + Diagonal ahead, − Slide on lines",
+    "Scout: + Diagonal ahead, + Slide on lines, − Diagonal step, − Hop"
+   ]
+  },
+  {
+   "gen": 4,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r3-leader-s118-c128-x024",
+     "score": 1.448,
+     "error": 4
+    },
+    {
+     "id": "r3-edge-s001-c310-x109",
+     "score": 1.409,
+     "error": 4
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x18e",
+     "score": 1.405,
+     "error": 3.5
+    },
+    {
+     "id": "r3-edge-s001-c218-x109",
+     "score": 1.402,
+     "error": 4
+    },
+    {
+     "id": "r3-edge-s001-c010-x109",
+     "score": 1.392,
+     "error": 4
+    },
+    {
+     "id": "r4-leader-s118-c12c-x024",
+     "score": 1.367,
+     "error": 4.5
+    },
+    {
+     "id": "r4-leader-s198-c02c-x024",
+     "score": 1.358,
+     "error": 3.7
+    },
+    {
+     "id": "r3-leader-s018-c0ac-x18c",
+     "score": 1.337,
+     "error": 7
+    },
+    {
+     "id": "r3-leader-s014-c0ac-x18c",
+     "score": 1.335,
+     "error": 5
+    },
+    {
+     "id": "r3-edge-s003-c014-x10a",
+     "score": 1.33,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s11a-c02c-x024",
+     "score": 1.324,
+     "error": 4.6
+    },
+    {
+     "id": "r4-leader-s001-c0ac-x188",
+     "score": 1.32,
+     "error": 6.5
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x088",
+     "score": 1.315,
+     "error": 9
+    },
+    {
+     "id": "r3-leader-s11a-c12c-x024",
+     "score": 1.284,
+     "error": 8
+    },
+    {
+     "id": "r3-leader-s001-c010-x18c",
+     "score": 1.281,
+     "error": 7.5
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x18a",
+     "score": 1.268,
+     "error": 7.5
+    },
+    {
+     "id": "r3-edge-s001-c210-x10a",
+     "score": 1.211,
+     "error": 11
+    },
+    {
+     "id": "r4-leader-s118-c02c-x020",
+     "score": 1.191,
+     "error": 10
+    },
+    {
+     "id": "r4-leader-s318-c02c-x024",
+     "score": 1.175,
+     "error": 8.8
+    },
+    {
+     "id": "r4-edge-s110-c005-x024",
+     "score": 1.095,
+     "error": 13
+    },
+    {
+     "id": "r4-leader-s010-c095-x18c",
+     "score": 1.057,
+     "error": 13
+    },
+    {
+     "id": "r3-leader-s090-c2ac-x18c",
+     "score": 1.025,
+     "error": 10.8
+    },
+    {
+     "id": "r3-edge-s118-c02c-x024",
+     "score": 1.018,
+     "error": 19
+    },
+    {
+     "id": "r3-leader-s001-c210-x109",
+     "score": 0.942,
+     "error": 10
+    },
+    {
+     "id": "r3-edge-s118-c12c-x024",
+     "score": 0.55,
+     "error": 25
+    },
+    {
+     "id": "r3-edge-s001-c095-x18c",
+     "score": 0.463,
+     "error": 21
+    },
+    {
+     "id": "r3-leader-s001-c010-x108",
+     "score": 0.348,
+     "error": 16
+    },
+    {
+     "id": "r3-edge-s118-c005-x024",
+     "score": -0.058,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s010-c010-x188",
+     "score": -0.165,
+     "error": 43
+    },
+    {
+     "id": "r4-edge-s050-c095-x18c",
+     "score": -0.172,
+     "error": 49
+    },
+    {
+     "id": "r3-leader-s001-c0ac-x108",
+     "score": -0.267,
+     "error": 50
+    },
+    {
+     "id": "r3-edge-s021-c010-x108",
+     "score": -0.522,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r3-leader-s118-c128-x024",
+    "cells": 37,
+    "goal": "Capture the Leader",
+    "pieces": {
+     "soldier": [
+      "Diagonal step",
+      "Diagonal ahead",
+      "Hop"
+     ],
+     "captain": [
+      "Diagonal step",
+      "Slide on lines",
+      "Hop"
+     ],
+     "scout": [
+      "Step sideways",
+      "Slide on lines"
+     ]
+    },
+    "score": 1.448,
+    "error": 4,
+    "drawRate": 2.1,
+    "skill": 98.8
+   },
+   "changes": [
+    "Board: 61 → 37 cells",
+    "Goal: Reach the far edge → Capture the Leader",
+    "Captain: + Slide on lines, + Hop, − Step, − Step sideways, − Diagonal ahead, − Jump",
+    "Scout: − Diagonal ahead, − Jump"
+   ]
+  },
+  {
+   "gen": 5,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r4-edge-s010-c0ac-x188",
+     "score": 1.498,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x38c",
+     "score": 1.476,
+     "error": 2.9
+    },
+    {
+     "id": "r4-edge-s010-c2ac-x18c",
+     "score": 1.45,
+     "error": 5
+    },
+    {
+     "id": "r4-leader-s118-c02c-x026",
+     "score": 1.405,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s210-c0ac-x18c",
+     "score": 1.391,
+     "error": 3.5
+    },
+    {
+     "id": "r4-edge-s001-c210-x109",
+     "score": 1.378,
+     "error": 7
+    },
+    {
+     "id": "r3-leader-s010-c0ac-x18e",
+     "score": 1.368,
+     "error": 5
+    },
+    {
+     "id": "r4-leader-s010-c38c-x18c",
+     "score": 1.361,
+     "error": 4.6
+    },
+    {
+     "id": "r3-leader-s118-c12c-x020",
+     "score": 1.359,
+     "error": 6
+    },
+    {
+     "id": "r4-leader-s010-c2bc-x18c",
+     "score": 1.344,
+     "error": 6.7
+    },
+    {
+     "id": "r4-edge-s118-c02c-x034",
+     "score": 1.336,
+     "error": 8
+    },
+    {
+     "id": "r4-edge-s118-c099-x0b4",
+     "score": 1.324,
+     "error": 8.3
+    },
+    {
+     "id": "r4-leader-s119-c128-x024",
+     "score": 1.317,
+     "error": 3
+    },
+    {
+     "id": "r3-edge-s001-c311-x109",
+     "score": 1.309,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s010-c12c-x18c",
+     "score": 1.293,
+     "error": 9
+    },
+    {
+     "id": "r4-edge-s118-c005-x02c",
+     "score": 1.292,
+     "error": 10
+    },
+    {
+     "id": "r4-leader-s118-c0ac-x18c",
+     "score": 1.289,
+     "error": 7.1
+    },
+    {
+     "id": "r4-leader-s010-c18c-x18c",
+     "score": 1.283,
+     "error": 8
+    },
+    {
+     "id": "r3-leader-s11a-c128-x024",
+     "score": 1.28,
+     "error": 9
+    },
+    {
+     "id": "r3-edge-s118-c09d-x18c",
+     "score": 1.27,
+     "error": 11
+    },
+    {
+     "id": "r3-edge-s101-c210-x109",
+     "score": 1.161,
+     "error": 10
+    },
+    {
+     "id": "r3-leader-s010-c09d-x18c",
+     "score": 1.161,
+     "error": 9
+    },
+    {
+     "id": "r3-edge-s005-c210-x109",
+     "score": 1.146,
+     "error": 12
+    },
+    {
+     "id": "r3-edge-s001-c010-x10b",
+     "score": 1.006,
+     "error": 17
+    },
+    {
+     "id": "r3-edge-s118-c0bd-x0b4",
+     "score": 0.955,
+     "error": 19
+    },
+    {
+     "id": "r4-edge-s001-c2ac-x109",
+     "score": 0.925,
+     "error": 20
+    },
+    {
+     "id": "r4-leader-s010-c005-x024",
+     "score": 0.896,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s030-c0ac-x188",
+     "score": 0.866,
+     "error": 21
+    },
+    {
+     "id": "r3-leader-s198-c128-x024",
+     "score": 0.819,
+     "error": 22
+    },
+    {
+     "id": "r3-edge-s118-c310-x109",
+     "score": 0.434,
+     "error": 29
+    },
+    {
+     "id": "r3-edge-s001-c390-x109",
+     "score": 0.335,
+     "error": 23
+    },
+    {
+     "id": "r4-edge-s118-c09d-x0f4",
+     "score": -0.78,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r4-edge-s010-c0ac-x188",
+    "cells": 61,
+    "goal": "Reach the far edge",
+    "pieces": {
+     "soldier": [
+      "Diagonal ahead"
+     ],
+     "captain": [
+      "Step sideways",
+      "Diagonal step",
+      "Slide on lines",
+      "Jump"
+     ],
+     "scout": [
+      "Diagonal step",
+      "Jump",
+      "Hop"
+     ]
+    },
+    "score": 1.498,
+    "error": 3,
+    "drawRate": 0,
+    "skill": 97.5
+   },
+   "changes": [
+    "Board: 37 → 61 cells",
+    "Goal: Capture the Leader → Reach the far edge",
+    "Soldier: − Diagonal step, − Hop",
+    "Captain: + Step sideways, + Jump, − Hop",
+    "Scout: + Diagonal step, + Jump, + Hop, − Step sideways, − Slide on lines"
+   ]
+  },
+  {
+   "gen": 6,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r4-edge-s090-c0ac-x188",
+     "score": 1.431,
+     "error": 5.5
+    },
+    {
+     "id": "r4-edge-s012-c0ac-x188",
+     "score": 1.429,
+     "error": 5
+    },
+    {
+     "id": "r4-edge-s118-c0ac-x38c",
+     "score": 1.418,
+     "error": 4.2
+    },
+    {
+     "id": "r3-edge-s101-c010-x10b",
+     "score": 1.386,
+     "error": 3
+    },
+    {
+     "id": "r3-leader-s010-c0ac-x38c",
+     "score": 1.379,
+     "error": 6
+    },
+    {
+     "id": "r4-edge-s010-c0ac-x38c",
+     "score": 1.375,
+     "error": 6.7
+    },
+    {
+     "id": "r4-leader-s118-c0ac-x024",
+     "score": 1.355,
+     "error": 7.1
+    },
+    {
+     "id": "r4-leader-s010-c1ac-x18c",
+     "score": 1.354,
+     "error": 7
+    },
+    {
+     "id": "r3-leader-s118-c02c-x024",
+     "score": 1.354,
+     "error": 5
+    },
+    {
+     "id": "r3-leader-s118-c124-x224",
+     "score": 1.339,
+     "error": 4.2
+    },
+    {
+     "id": "r4-edge-s118-c09d-x18c",
+     "score": 1.304,
+     "error": 8
+    },
+    {
+     "id": "r4-edge-s118-c0ac-x188",
+     "score": 1.301,
+     "error": 8.3
+    },
+    {
+     "id": "r4-leader-s014-c0ac-x18c",
+     "score": 1.288,
+     "error": 6.3
+    },
+    {
+     "id": "r4-leader-s010-c2ac-x188",
+     "score": 1.279,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s118-c02c-x0b4",
+     "score": 1.275,
+     "error": 9
+    },
+    {
+     "id": "r4-edge-s118-c19d-x0b4",
+     "score": 1.239,
+     "error": 10
+    },
+    {
+     "id": "r3-leader-s118-c12c-x026",
+     "score": 1.226,
+     "error": 11
+    },
+    {
+     "id": "r4-leader-s010-c2ac-x19c",
+     "score": 1.216,
+     "error": 10.5
+    },
+    {
+     "id": "r4-edge-s010-c0ae-x188",
+     "score": 1.196,
+     "error": 12.5
+    },
+    {
+     "id": "r4-leader-s010-c0ad-x18c",
+     "score": 1.163,
+     "error": 11.5
+    },
+    {
+     "id": "r4-leader-s010-c06c-x18c",
+     "score": 1.102,
+     "error": 9.5
+    },
+    {
+     "id": "r3-edge-s001-c230-x109",
+     "score": 1.083,
+     "error": 13
+    },
+    {
+     "id": "r3-edge-s118-c09d-x109",
+     "score": 1.053,
+     "error": 18
+    },
+    {
+     "id": "r3-leader-s001-c010-x10a",
+     "score": 1.028,
+     "error": 2
+    },
+    {
+     "id": "r4-edge-s010-c12c-x024",
+     "score": 0.938,
+     "error": 16.7
+    },
+    {
+     "id": "r3-leader-s158-c128-x026",
+     "score": 0.924,
+     "error": 18
+    },
+    {
+     "id": "r4-edge-s001-c09d-x109",
+     "score": 0.828,
+     "error": 13
+    },
+    {
+     "id": "r3-edge-s010-c2ac-x18c",
+     "score": 0.685,
+     "error": 28
+    },
+    {
+     "id": "r3-edge-s001-c010-x0b4",
+     "score": 0.511,
+     "error": 19.5
+    },
+    {
+     "id": "r4-leader-s010-c2ac-x1cc",
+     "score": 0.413,
+     "error": 25
+    },
+    {
+     "id": "r4-edge-s158-c005-x024",
+     "score": -0.029,
+     "error": 42
+    },
+    {
+     "id": "r3-edge-s091-c210-x109",
+     "score": -0.172,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r4-edge-s010-c0ac-x188",
+    "cells": 61,
+    "goal": "Reach the far edge",
+    "pieces": {
+     "soldier": [
+      "Diagonal ahead"
+     ],
+     "captain": [
+      "Step sideways",
+      "Diagonal step",
+      "Slide on lines",
+      "Jump"
+     ],
+     "scout": [
+      "Diagonal step",
+      "Jump",
+      "Hop"
+     ]
+    },
+    "score": 1.498,
+    "error": 3,
+    "drawRate": 0,
+    "skill": 97.5
+   },
+   "changes": []
+  },
+  {
+   "gen": 7,
+   "screened": 32,
+   "points": [
+    {
+     "id": "r4-leader-s010-c0ac-x30c",
+     "score": 1.509,
+     "error": 2
+    },
+    {
+     "id": "r4-edge-s118-c09d-x0a4",
+     "score": 1.479,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s011-c0ac-x38c",
+     "score": 1.456,
+     "error": 2.1
+    },
+    {
+     "id": "r4-leader-s118-c09d-x0b4",
+     "score": 1.448,
+     "error": 3
+    },
+    {
+     "id": "r4-leader-s010-c0ac-x10c",
+     "score": 1.442,
+     "error": 3.3
+    },
+    {
+     "id": "r4-leader-s010-c22c-x18c",
+     "score": 1.418,
+     "error": 2.5
+    },
+    {
+     "id": "r3-edge-s001-c211-x109",
+     "score": 1.394,
+     "error": 3.5
+    },
+    {
+     "id": "r4-leader-s010-c0a4-x18c",
+     "score": 1.368,
+     "error": 6.7
+    },
+    {
+     "id": "r4-edge-s118-c29d-x0b4",
+     "score": 1.364,
+     "error": 5.8
+    },
+    {
+     "id": "r4-edge-s090-c0ac-x18a",
+     "score": 1.356,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s090-c0ac-x188",
+     "score": 1.353,
+     "error": 6
+    },
+    {
+     "id": "r3-leader-s118-c12c-x034",
+     "score": 1.351,
+     "error": 6.5
+    },
+    {
+     "id": "r3-leader-s10c-c128-x024",
+     "score": 1.343,
+     "error": 6.5
+    },
+    {
+     "id": "r3-edge-s001-c010-x11a",
+     "score": 1.323,
+     "error": 6.5
+    },
+    {
+     "id": "r4-edge-s118-c09d-x034",
+     "score": 1.305,
+     "error": 5
+    },
+    {
+     "id": "r3-leader-s108-c12c-x034",
+     "score": 1.291,
+     "error": 8.5
+    },
+    {
+     "id": "r3-edge-s001-c210-x024",
+     "score": 1.253,
+     "error": 8
+    },
+    {
+     "id": "r4-leader-s11c-c02c-x024",
+     "score": 1.193,
+     "error": 9
+    },
+    {
+     "id": "r3-leader-s021-c010-x10a",
+     "score": 1.127,
+     "error": 8
+    },
+    {
+     "id": "r3-leader-s001-c010-x024",
+     "score": 1.067,
+     "error": 5
+    },
+    {
+     "id": "r3-edge-s001-c014-x10a",
+     "score": 1.059,
+     "error": 16
+    },
+    {
+     "id": "r3-leader-s11c-c128-x024",
+     "score": 1.058,
+     "error": 16
+    },
+    {
+     "id": "r3-leader-s198-c128-x064",
+     "score": 1.03,
+     "error": 11
+    },
+    {
+     "id": "r3-edge-s118-c09d-x0b4",
+     "score": 0.997,
+     "error": 18
+    },
+    {
+     "id": "r4-edge-s010-c02c-x18c",
+     "score": 0.885,
+     "error": 23
+    },
+    {
+     "id": "r4-edge-s090-c09d-x188",
+     "score": 0.865,
+     "error": 21
+    },
+    {
+     "id": "r4-edge-s001-c0ac-x10a",
+     "score": 0.8,
+     "error": 25
+    },
+    {
+     "id": "r3-edge-s118-c128-x024",
+     "score": 0.46,
+     "error": 28
+    },
+    {
+     "id": "r3-edge-s090-c0ac-x188",
+     "score": 0.243,
+     "error": 39
+    },
+    {
+     "id": "r4-edge-s050-c0ac-x188",
+     "score": 0.178,
+     "error": 39
+    },
+    {
+     "id": "r4-edge-s118-c0dd-x0b4",
+     "score": -0.77,
+     "error": 50
+    },
+    {
+     "id": "r3-leader-s118-c16c-x024",
+     "score": -0.79,
+     "error": 50
+    }
+   ],
+   "best": {
+    "id": "r4-leader-s010-c0ac-x30c",
+    "cells": 61,
+    "goal": "Capture the Leader",
+    "pieces": {
+     "soldier": [
+      "Diagonal ahead"
+     ],
+     "captain": [
+      "Step sideways",
+      "Diagonal step",
+      "Slide on lines",
+      "Jump"
+     ],
+     "scout": [
+      "Step sideways",
+      "Diagonal step",
+      "Hop",
+      "Step back"
+     ]
+    },
+    "score": 1.509,
+    "error": 2,
+    "drawRate": 1.6,
+    "skill": 97.5
+   },
+   "changes": [
+    "Goal: Reach the far edge → Capture the Leader",
+    "Scout: + Step sideways, + Step back, − Jump"
+   ]
+  }
+ ],
+ "finals": [
+  {
+   "id": "r4-leader-s010-c0ac-x30c",
+   "cells": 61,
+   "goal": "Capture the Leader",
+   "pieces": {
+    "soldier": [
+     "Diagonal ahead"
+    ],
+    "captain": [
+     "Step sideways",
+     "Diagonal step",
+     "Slide on lines",
+     "Jump"
+    ],
+    "scout": [
+     "Step sideways",
+     "Diagonal step",
+     "Hop",
+     "Step back"
+    ]
+   },
+   "searchError": 2,
+   "retestError": 2.9,
+   "retestGames": 2600,
+   "confirmError": null,
+   "chosen": false
+  },
+  {
+   "id": "r4-edge-s010-c0ac-x188",
+   "cells": 61,
+   "goal": "Reach the far edge",
+   "pieces": {
+    "soldier": [
+     "Diagonal ahead"
+    ],
+    "captain": [
+     "Step sideways",
+     "Diagonal step",
+     "Slide on lines",
+     "Jump"
+    ],
+    "scout": [
+     "Diagonal step",
+     "Jump",
+     "Hop"
+    ]
+   },
+   "searchError": 3,
+   "retestError": 8.6,
+   "retestGames": 2600,
+   "confirmError": null,
+   "chosen": false
+  },
+  {
+   "id": "r4-edge-s118-c09d-x0a4",
+   "cells": 61,
+   "goal": "Reach the far edge",
+   "pieces": {
+    "soldier": [
+     "Diagonal step",
+     "Diagonal ahead",
+     "Hop"
+    ],
+    "captain": [
+     "Step",
+     "Step sideways",
+     "Diagonal step",
+     "Diagonal ahead",
+     "Jump"
+    ],
+    "scout": [
+     "Step sideways",
+     "Slide on lines",
+     "Jump"
+    ]
+   },
+   "searchError": 3,
+   "retestError": 4.5,
+   "retestGames": 2600,
+   "confirmError": null,
+   "chosen": false
+  },
+  {
+   "id": "r4-leader-s010-c0ac-x38c",
+   "cells": 61,
+   "goal": "Capture the Leader",
+   "pieces": {
+    "soldier": [
+     "Diagonal ahead"
+    ],
+    "captain": [
+     "Step sideways",
+     "Diagonal step",
+     "Slide on lines",
+     "Jump"
+    ],
+    "scout": [
+     "Step sideways",
+     "Diagonal step",
+     "Jump",
+     "Hop",
+     "Step back"
+    ]
+   },
+   "searchError": 2.9,
+   "retestError": 3.1,
+   "retestGames": 2600,
+   "confirmError": null,
+   "chosen": false
+  },
+  {
+   "id": "r4-leader-s011-c0ac-x38c",
+   "cells": 61,
+   "goal": "Capture the Leader",
+   "pieces": {
+    "soldier": [
+     "Step",
+     "Diagonal ahead"
+    ],
+    "captain": [
+     "Step sideways",
+     "Diagonal step",
+     "Slide on lines",
+     "Jump"
+    ],
+    "scout": [
+     "Step sideways",
+     "Diagonal step",
+     "Jump",
+     "Hop",
+     "Step back"
+    ]
+   },
+   "searchError": 2.1,
+   "retestError": 1.9,
+   "retestGames": 2600,
+   "confirmError": 0.8,
+   "chosen": true
+  },
+  {
+   "id": "r4-edge-s010-c2ac-x18c",
+   "cells": 61,
+   "goal": "Reach the far edge",
+   "pieces": {
+    "soldier": [
+     "Diagonal ahead"
+    ],
+    "captain": [
+     "Step sideways",
+     "Diagonal step",
+     "Slide on lines",
+     "Jump",
+     "Step back"
+    ],
+    "scout": [
+     "Step sideways",
+     "Diagonal step",
+     "Jump",
+     "Hop"
+    ]
+   },
+   "searchError": 5,
+   "retestError": 2.5,
+   "retestGames": 2600,
+   "confirmError": 2.5,
+   "chosen": false
+  }
+ ],
+ "best": {
+  "id": "r4-leader-s011-c0ac-x38c",
+  "cells": 61,
+  "goal": "Capture the Leader",
+  "pieces": {
+   "soldier": [
+    "Step",
+    "Diagonal ahead"
+   ],
+   "captain": [
+    "Step sideways",
+    "Diagonal step",
+    "Slide on lines",
+    "Jump"
+   ],
+   "scout": [
+    "Step sideways",
+    "Diagonal step",
+    "Jump",
+    "Hop",
+    "Step back"
+   ]
+  },
+  "error": 0.8
+ }
+}
