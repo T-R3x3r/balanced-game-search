@@ -11,7 +11,7 @@ A 61-cell hex board. Each side has 6 Soldiers, 2 Captains, 2 Scouts and a Leader
 | Agents | Games | White score |
 | ------ | ----: | ----------: |
 | depth 1 vs 1 | 2,000 | 49.5% |
-| depth 2 vs 2 | 3,000 | 49.2% |
+| depth 2 vs 2 | 3,000 | 49.3% |
 | depth 3 vs 3 | 3,000 | 49.8% |
 
 A draw counts as half; between 1 and 12 percent of games were drawn. Depth 3 beats depth 1 in 99.5% of games and depth 2 in 97.3%, so thinking ahead pays off.
