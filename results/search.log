@@ -1,0 +1,16 @@
+[95s] gen 0: screened 48, best r4-leader-s118-c085-x024 fitness 1.246 (white d2 50.0%, d3 50.5%, draws d3 11.0%, d3>d2 100.0%)
+[213s] gen 1: screened 32, best r3-edge-s001-c210-x109 fitness 1.442 (white d2 51.2%, d3 52.0%, draws d3 4.0%, d3>d2 96.3%)
+[339s] gen 2: screened 32, best r4-leader-s010-c0ac-x18c fitness 1.446 (white d2 46.3%, d3 50.5%, draws d3 3.0%, d3>d2 97.5%)
+[474s] gen 3: screened 32, best r4-edge-s118-c09d-x0b4 fitness 1.448 (white d2 49.6%, d3 51.0%, draws d3 4.0%, d3>d2 97.5%)
+[588s] gen 4: screened 32, best r3-leader-s118-c128-x024 fitness 1.448 (white d2 51.7%, d3 51.5%, draws d3 3.0%, d3>d2 98.8%)
+[729s] gen 5: screened 32, best r4-edge-s010-c0ac-x188 fitness 1.498 (white d2 50.8%, d3 53.0%, draws d3 0.0%, d3>d2 97.5%)
+[863s] gen 6: screened 32, best r4-edge-s010-c0ac-x188 fitness 1.498 (white d2 50.8%, d3 53.0%, draws d3 0.0%, d3>d2 97.5%)
+[1040s] gen 7: screened 32, best r4-leader-s010-c0ac-x30c fitness 1.509 (white d2 50.0%, d3 52.0%, draws d3 2.0%, d3>d2 97.5%)
+[1040s] final eval: r4-leader-s010-c0ac-x30c, r4-edge-s010-c0ac-x188, r4-edge-s118-c09d-x0a4, r4-leader-s010-c0ac-x38c, r4-leader-s011-c0ac-x38c, r4-edge-s010-c2ac-x18c
+[1085s] final r4-leader-s010-c0ac-x30c: fitness 1.474, white d1 47.1% d2 50.0% d3 50.7%, draws d3 1.8%, d3>d1 99.7%, d3>d2 96.0%
+[1117s] final r4-edge-s010-c0ac-x188: fitness 1.319, white d1 47.7% d2 50.4% d3 41.4%, draws d3 0.0%, d3>d1 100.0%, d3>d2 95.3%
+[1190s] final r4-edge-s118-c09d-x0a4: fitness 1.440, white d1 45.5% d2 51.2% d3 53.8%, draws d3 3.3%, d3>d1 100.0%, d3>d2 97.7%
+[1236s] final r4-leader-s010-c0ac-x38c: fitness 1.446, white d1 51.4% d2 48.0% d3 53.1%, draws d3 1.5%, d3>d1 99.0%, d3>d2 94.5%
+[1584s] final r4-leader-s011-c0ac-x38c: fitness 1.462, white d1 51.9% d2 48.1% d3 48.9%, draws d3 5.4%, d3>d1 100.0%, d3>d2 98.0%
+[1623s] final r4-edge-s010-c2ac-x18c: fitness 1.501, white d1 52.2% d2 52.5% d3 49.4%, draws d3 0.5%, d3>d1 100.0%, d3>d2 95.7%
+[1623s] done: screened 272 rule sets

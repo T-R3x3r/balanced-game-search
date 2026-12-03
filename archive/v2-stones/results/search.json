@@ -1,0 +1,6879 @@
+{
+ "config": {
+  "seed": 20261203,
+  "population": 28,
+  "generations": 4,
+  "keep": 8,
+  "children": 20,
+  "finalists": 4,
+  "screen": [
+   [
+    "eq-d2",
+    "d2",
+    "d2",
+    80
+   ],
+   [
+    "eq-d3",
+    "d3",
+    "d3",
+    60
+   ],
+   [
+    "skill-d3-d1",
+    "d3",
+    "d1",
+    24
+   ],
+   [
+    "skill-d3-d2",
+    "d3",
+    "d2",
+    24
+   ]
+  ],
+  "final": [
+   [
+    "eq-d1",
+    "d1",
+    "d1",
+    400
+   ],
+   [
+    "eq-d2",
+    "d2",
+    "d2",
+    600
+   ],
+   [
+    "eq-d3",
+    "d3",
+    "d3",
+    600
+   ],
+   [
+    "skill-d2-d1",
+    "d2",
+    "d1",
+    200
+   ],
+   [
+    "skill-d3-d1",
+    "d3",
+    "d1",
+    200
+   ],
+   [
+    "skill-d3-d2",
+    "d3",
+    "d2",
+    200
+   ]
+  ]
+ },
+ "history": [
+  {
+   "gen": 0,
+   "screened": 28,
+   "best": "r3-h12-slide-surround-t5-k0-black",
+   "bestFitness": 0.8583333333333333,
+   "top": [
+    {
+     "id": "r3-h12-slide-surround-t5-k0-black",
+     "fitness": 0.858
+    },
+    {
+     "id": "r3-h10-jump-sandwich-t5-k0-draw",
+     "fitness": 0.844
+    },
+    {
+     "id": "r3-h12-slide-sandwich-t4-k0-draw",
+     "fitness": 0.779
+    },
+    {
+     "id": "r3-h12-step-surround-t2-k0-black",
+     "fitness": 0.679
+    },
+    {
+     "id": "r3-h12-slide-surround-t2-k0-black",
+     "fitness": 0.662
+    },
+    {
+     "id": "r3-h10-step-sandwich-t3-k0-draw",
+     "fitness": 0.662
+    },
+    {
+     "id": "r3-h10-jump-surround-t3-k0-draw",
+     "fitness": 0.524
+    },
+    {
+     "id": "r3-h10-slide-surround-t2-k1-black",
+     "fitness": 0.5
+    }
+   ]
+  },
+  {
+   "gen": 1,
+   "screened": 20,
+   "best": "r3-h12-step-sandwich-t2-k0-draw",
+   "bestFitness": 0.9366666666666666,
+   "top": [
+    {
+     "id": "r3-h12-step-sandwich-t2-k0-draw",
+     "fitness": 0.937
+    },
+    {
+     "id": "r3-h12-slide-surround-t5-k0-black",
+     "fitness": 0.858
+    },
+    {
+     "id": "r3-h10-jump-sandwich-t5-k0-draw",
+     "fitness": 0.844
+    },
+    {
+     "id": "r3-h12-slide-sandwich-t4-k0-draw",
+     "fitness": 0.779
+    },
+    {
+     "id": "r3-h12-jump-surround-t3-k0-draw",
+     "fitness": 0.767
+    },
+    {
+     "id": "r3-h12-jump-sandwich-t4-k0-draw",
+     "fitness": 0.686
+    },
+    {
+     "id": "r3-h12-slide-sandwich-t3-k0-draw",
+     "fitness": 0.684
+    },
+    {
+     "id": "r3-h12-slide-surround-t2-k1-black",
+     "fitness": 0.683
+    }
+   ]
+  },
+  {
+   "gen": 2,
+   "screened": 20,
+   "best": "r3-h12-slide-surround-t4-k0-draw",
+   "bestFitness": 1.0833333333333333,
+   "top": [
+    {
+     "id": "r3-h12-slide-surround-t4-k0-draw",
+     "fitness": 1.083
+    },
+    {
+     "id": "r3-h12-step-surround-t3-k0-draw",
+     "fitness": 0.977
+    },
+    {
+     "id": "r3-h12-step-sandwich-t2-k0-draw",
+     "fitness": 0.937
+    },
+    {
+     "id": "r3-h12-step-surround-t4-k0-draw",
+     "fitness": 0.904
+    },
+    {
+     "id": "r3-h12-slide-surround-t3-k0-draw",
+     "fitness": 0.876
+    },
+    {
+     "id": "r3-h12-slide-surround-t5-k0-black",
+     "fitness": 0.858
+    },
+    {
+     "id": "r3-h10-jump-sandwich-t5-k0-draw",
+     "fitness": 0.844
+    },
+    {
+     "id": "r3-h12-step-sandwich-t4-k0-draw",
+     "fitness": 0.838
+    }
+   ]
+  },
+  {
+   "gen": 3,
+   "screened": 20,
+   "best": "r3-h12-step-surround-t2-k0-draw",
+   "bestFitness": 1.0866666666666667,
+   "top": [
+    {
+     "id": "r3-h12-step-surround-t2-k0-draw",
+     "fitness": 1.087
+    },
+    {
+     "id": "r3-h12-slide-surround-t4-k0-draw",
+     "fitness": 1.083
+    },
+    {
+     "id": "r3-h12-slide-surround-t5-k0-draw",
+     "fitness": 1.05
+    },
+    {
+     "id": "r3-h12-step-surround-t3-k0-draw",
+     "fitness": 0.977
+    },
+    {
+     "id": "r3-h12-step-sandwich-t2-k0-draw",
+     "fitness": 0.937
+    },
+    {
+     "id": "r3-h12-step-surround-t4-k0-draw",
+     "fitness": 0.904
+    },
+    {
+     "id": "r3-h12-slide-surround-t3-k0-draw",
+     "fitness": 0.876
+    },
+    {
+     "id": "r3-h12-slide-surround-t5-k0-black",
+     "fitness": 0.858
+    }
+   ]
+  }
+ ],
+ "screened": [
+  {
+   "id": "r3-h12-step-surround-t2-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 20,
+     "black": 17,
+     "draw": 43,
+     "drawRate": 0.5375,
+     "avgPlies": 96.8,
+     "reasons": {
+      "move-limit": 73,
+      "captures": 7
+     },
+     "whiteScore": 0.51875,
+     "ci": [
+      0.41093498411698265,
+      0.6248467757730959
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 28,
+     "black": 30,
+     "draw": 2,
+     "drawRate": 0.03333333333333333,
+     "avgPlies": 52.13333333333333,
+     "reasons": {
+      "move-limit": 15,
+      "captures": 45
+     },
+     "whiteScore": 0.48333333333333334,
+     "ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 12,
+     "draw": 1,
+     "drawRate": 0.041666666666666664,
+     "avgPlies": 42.041666666666664,
+     "reasons": {
+      "captures": 21,
+      "move-limit": 3
+     },
+     "strongScore": 0.8958333333333334,
+     "ci": [
+      0.715284126699009,
+      0.9671479174363856
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 10,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 83.45833333333333,
+     "reasons": {
+      "move-limit": 15,
+      "captures": 9
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 1.0866666666666667
+  },
+  {
+   "id": "r3-h12-slide-surround-t4-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 18,
+     "black": 21,
+     "draw": 41,
+     "drawRate": 0.5125,
+     "avgPlies": 99.1,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.48125,
+     "ci": [
+      0.3751532242269043,
+      0.5890650158830175
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 27,
+     "black": 30,
+     "draw": 3,
+     "drawRate": 0.05,
+     "avgPlies": 78.33333333333333,
+     "reasons": {
+      "move-limit": 33,
+      "captures": 27
+     },
+     "whiteScore": 0.475,
+     "ci": [
+      0.35399664655863605,
+      0.5990120499652606
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 12,
+     "draw": 1,
+     "drawRate": 0.041666666666666664,
+     "avgPlies": 51.583333333333336,
+     "reasons": {
+      "captures": 21,
+      "move-limit": 3
+     },
+     "strongScore": 0.9791666666666666,
+     "ci": [
+      0.8282807391346305,
+      0.9978212090292682
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 12,
+     "draw": 3,
+     "drawRate": 0.125,
+     "avgPlies": 85.16666666666667,
+     "reasons": {
+      "move-limit": 17,
+      "captures": 7
+     },
+     "strongScore": 0.8125,
+     "ci": [
+      0.6181206308478111,
+      0.9206415092590794
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 1.0833333333333333
+  },
+  {
+   "id": "r3-h12-slide-surround-t5-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 26,
+     "black": 17,
+     "draw": 37,
+     "drawRate": 0.4625,
+     "avgPlies": 99.2,
+     "reasons": {
+      "move-limit": 77,
+      "captures": 3
+     },
+     "whiteScore": 0.55625,
+     "ci": [
+      0.4472931289211797,
+      0.6600521507490558
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 28,
+     "black": 30,
+     "draw": 2,
+     "drawRate": 0.03333333333333333,
+     "avgPlies": 78.21666666666667,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 37
+     },
+     "whiteScore": 0.48333333333333334,
+     "ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 53.25,
+     "reasons": {
+      "captures": 20,
+      "move-limit": 4
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 12,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 96.75,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 1.0504166666666668
+  },
+  {
+   "id": "r3-h12-step-surround-t3-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 16,
+     "black": 20,
+     "draw": 44,
+     "drawRate": 0.55,
+     "avgPlies": 98.375,
+     "reasons": {
+      "move-limit": 77,
+      "captures": 3
+     },
+     "whiteScore": 0.475,
+     "ci": [
+      0.3692454986165162,
+      0.5830454881967124
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 33,
+     "black": 25,
+     "draw": 2,
+     "drawRate": 0.03333333333333333,
+     "avgPlies": 71.75,
+     "reasons": {
+      "captures": 29,
+      "move-limit": 31
+     },
+     "whiteScore": 0.5666666666666667,
+     "ci": [
+      0.44103214654694856,
+      0.6842779960559936
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 42.25,
+     "reasons": {
+      "captures": 21,
+      "move-limit": 3
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 13,
+     "black": 10,
+     "draw": 1,
+     "drawRate": 0.041666666666666664,
+     "avgPlies": 77.125,
+     "reasons": {
+      "move-limit": 13,
+      "captures": 11
+     },
+     "strongScore": 0.8958333333333334,
+     "ci": [
+      0.715284126699009,
+      0.9671479174363856
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.9770833333333334
+  },
+  {
+   "id": "r3-h12-step-sandwich-t2-k0-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 19,
+     "black": 22,
+     "draw": 39,
+     "drawRate": 0.4875,
+     "avgPlies": 81.8,
+     "reasons": {
+      "move-limit": 57,
+      "captures": 23
+     },
+     "whiteScore": 0.48125,
+     "ci": [
+      0.3751532242269043,
+      0.5890650158830175
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 32,
+     "black": 28,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 20.533333333333335,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5333333333333333,
+     "ci": [
+      0.40893208671135106,
+      0.65372298459012
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 14.583333333333334,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 12,
+     "black": 8,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 44.666666666666664,
+     "reasons": {
+      "captures": 20,
+      "move-limit": 4
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.9366666666666666
+  },
+  {
+   "id": "r3-h12-step-surround-t4-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 14,
+     "black": 21,
+     "draw": 45,
+     "drawRate": 0.5625,
+     "avgPlies": 99.5,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.45625,
+     "ci": [
+      0.35161854685027244,
+      0.5648906800728779
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 32,
+     "draw": 5,
+     "drawRate": 0.08333333333333333,
+     "avgPlies": 81,
+     "reasons": {
+      "move-limit": 42,
+      "captures": 18
+     },
+     "whiteScore": 0.425,
+     "ci": [
+      0.3081649016859858,
+      0.550861187885704
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 74.25,
+     "reasons": {
+      "captures": 13,
+      "move-limit": 11
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 11,
+     "black": 9,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 97.29166666666667,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.9041666666666666
+  },
+  {
+   "id": "r3-h12-slide-surround-t3-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 18,
+     "black": 20,
+     "draw": 42,
+     "drawRate": 0.525,
+     "avgPlies": 99.1375,
+     "reasons": {
+      "move-limit": 77,
+      "captures": 3
+     },
+     "whiteScore": 0.4875,
+     "ci": [
+      0.38107693944368337,
+      0.5950685539629311
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 34,
+     "draw": 3,
+     "drawRate": 0.05,
+     "avgPlies": 62.983333333333334,
+     "reasons": {
+      "captures": 40,
+      "move-limit": 20
+     },
+     "whiteScore": 0.4083333333333333,
+     "ci": [
+      0.2931501465255004,
+      0.534548407395454
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 39.916666666666664,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 11,
+     "black": 11,
+     "draw": 2,
+     "drawRate": 0.08333333333333333,
+     "avgPlies": 80.16666666666667,
+     "reasons": {
+      "captures": 11,
+      "move-limit": 13
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.8758333333333334
+  },
+  {
+   "id": "r3-h12-slide-surround-t5-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 23,
+     "black": 57,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.2875,
+     "ci": [
+      0.19986786008396254,
+      0.3946055278284818
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 30,
+     "black": 30,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 81.15,
+     "reasons": {
+      "move-limit": 43,
+      "captures": 17
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 60.75,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.95833333333333,
+     "reasons": {
+      "move-limit": 21,
+      "captures": 3
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.8583333333333333
+  },
+  {
+   "id": "r3-h10-jump-sandwich-t5-k0-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 8,
+     "black": 8,
+     "draw": 64,
+     "drawRate": 0.8,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.392972274311075,
+      0.607027725688925
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 27,
+     "black": 31,
+     "draw": 2,
+     "drawRate": 0.03333333333333333,
+     "avgPlies": 49.6,
+     "reasons": {
+      "captures": 53,
+      "move-limit": 7
+     },
+     "whiteScore": 0.4666666666666667,
+     "ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 28.833333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 5,
+     "draw": 9,
+     "drawRate": 0.375,
+     "avgPlies": 93,
+     "reasons": {
+      "captures": 5,
+      "move-limit": 19
+     },
+     "strongScore": 0.6875,
+     "ci": [
+      0.4875206539862531,
+      0.8357366300778812
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.84375
+  },
+  {
+   "id": "r3-h12-step-sandwich-t4-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 11,
+     "black": 16,
+     "draw": 53,
+     "drawRate": 0.6625,
+     "avgPlies": 99.75,
+     "reasons": {
+      "captures": 3,
+      "move-limit": 77
+     },
+     "whiteScore": 0.46875,
+     "ci": [
+      0.36335378771365845,
+      0.5770099458028775
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 29,
+     "black": 31,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 32.15,
+     "reasons": {
+      "captures": 58,
+      "move-limit": 2
+     },
+     "whiteScore": 0.48333333333333334,
+     "ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 18.958333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 11,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 72.875,
+     "reasons": {
+      "move-limit": 11,
+      "captures": 13
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.8379166666666668
+  },
+  {
+   "id": "r3-h12-step-sandwich-t5-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 14,
+     "black": 9,
+     "draw": 57,
+     "drawRate": 0.7125,
+     "avgPlies": 99.9375,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.53125,
+     "ci": [
+      0.4229900541971225,
+      0.6366462122863414
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 28,
+     "black": 29,
+     "draw": 3,
+     "drawRate": 0.05,
+     "avgPlies": 43.733333333333334,
+     "reasons": {
+      "captures": 54,
+      "move-limit": 6
+     },
+     "whiteScore": 0.49166666666666664,
+     "ci": [
+      0.3695322513256868,
+      0.6148039808489453
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 21.541666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 10,
+     "draw": 10,
+     "drawRate": 0.4166666666666667,
+     "avgPlies": 81.5,
+     "reasons": {
+      "captures": 8,
+      "move-limit": 16
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.8195833333333332
+  },
+  {
+   "id": "r3-h10-step-surround-t3-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 4,
+     "black": 8,
+     "draw": 68,
+     "drawRate": 0.85,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.475,
+     "ci": [
+      0.3692454986165162,
+      0.5830454881967124
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 27,
+     "black": 30,
+     "draw": 3,
+     "drawRate": 0.05,
+     "avgPlies": 76.76666666666667,
+     "reasons": {
+      "captures": 22,
+      "move-limit": 38
+     },
+     "whiteScore": 0.475,
+     "ci": [
+      0.35399664655863605,
+      0.5990120499652606
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 76.08333333333333,
+     "reasons": {
+      "move-limit": 10,
+      "captures": 14
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 12,
+     "draw": 5,
+     "drawRate": 0.20833333333333334,
+     "avgPlies": 85.54166666666667,
+     "reasons": {
+      "move-limit": 19,
+      "captures": 5
+     },
+     "strongScore": 0.6875,
+     "ci": [
+      0.4875206539862531,
+      0.8357366300778812
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.8079166666666665
+  },
+  {
+   "id": "r3-h12-jump-sandwich-t3-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 16,
+     "black": 9,
+     "draw": 55,
+     "drawRate": 0.6875,
+     "avgPlies": 95.1125,
+     "reasons": {
+      "move-limit": 73,
+      "captures": 7
+     },
+     "whiteScore": 0.54375,
+     "ci": [
+      0.435109319927122,
+      0.6483814531497275
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 28,
+     "black": 32,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 27.533333333333335,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.4666666666666667,
+     "ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 16.583333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 12,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 66.70833333333333,
+     "reasons": {
+      "captures": 15,
+      "move-limit": 9
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.8062500000000001
+  },
+  {
+   "id": "r3-h12-jump-sandwich-t2-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 11,
+     "black": 14,
+     "draw": 55,
+     "drawRate": 0.6875,
+     "avgPlies": 93.3125,
+     "reasons": {
+      "move-limit": 70,
+      "captures": 10
+     },
+     "whiteScore": 0.48125,
+     "ci": [
+      0.3751532242269043,
+      0.5890650158830175
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 32,
+     "black": 28,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 25.166666666666668,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5333333333333333,
+     "ci": [
+      0.40893208671135106,
+      0.65372298459012
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 13.125,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 10,
+     "draw": 5,
+     "drawRate": 0.20833333333333334,
+     "avgPlies": 57.791666666666664,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.5625,
+     "ci": [
+      0.36940256543805056,
+      0.7383498625833276
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.80625
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t4-k0-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 3,
+     "draw": 75,
+     "drawRate": 0.9375,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.49375,
+     "ci": [
+      0.3870166263775906,
+      0.6010561203257166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 31,
+     "black": 29,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 31.216666666666665,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5166666666666667,
+     "ci": [
+      0.39307594850843575,
+      0.6382515871422999
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 20.916666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 9,
+     "draw": 6,
+     "drawRate": 0.25,
+     "avgPlies": 81.54166666666667,
+     "reasons": {
+      "move-limit": 13,
+      "captures": 11
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7791666666666665
+  },
+  {
+   "id": "r3-h12-jump-sandwich-t5-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 4,
+     "black": 10,
+     "draw": 66,
+     "drawRate": 0.825,
+     "avgPlies": 98.2625,
+     "reasons": {
+      "move-limit": 78,
+      "captures": 2
+     },
+     "whiteScore": 0.4625,
+     "ci": [
+      0.3574781238878701,
+      0.5709583563319731
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 34,
+     "black": 26,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 35.733333333333334,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5666666666666667,
+     "ci": [
+      0.44103214654694856,
+      0.6842779960559936
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 24.25,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 11,
+     "black": 8,
+     "draw": 5,
+     "drawRate": 0.20833333333333334,
+     "avgPlies": 73.625,
+     "reasons": {
+      "captures": 14,
+      "move-limit": 10
+     },
+     "strongScore": 0.7291666666666666,
+     "ci": [
+      0.5294728384090956,
+      0.8656193976692905
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7695833333333334
+  },
+  {
+   "id": "r3-h12-jump-surround-t3-k0-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 8,
+     "black": 9,
+     "draw": 63,
+     "drawRate": 0.7875,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.49375,
+     "ci": [
+      0.3870166263775906,
+      0.6010561203257166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 28,
+     "draw": 9,
+     "drawRate": 0.15,
+     "avgPlies": 97.26666666666667,
+     "reasons": {
+      "move-limit": 56,
+      "captures": 4
+     },
+     "whiteScore": 0.4583333333333333,
+     "ci": [
+      0.33858960793239956,
+      0.5830915529407614
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 12,
+     "draw": 2,
+     "drawRate": 0.08333333333333333,
+     "avgPlies": 79.58333333333333,
+     "reasons": {
+      "move-limit": 12,
+      "captures": 12
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 10,
+     "draw": 6,
+     "drawRate": 0.25,
+     "avgPlies": 98.29166666666667,
+     "reasons": {
+      "move-limit": 21,
+      "captures": 3
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7666666666666666
+  },
+  {
+   "id": "r3-h12-jump-surround-t4-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 12,
+     "black": 13,
+     "draw": 55,
+     "drawRate": 0.6875,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.49375,
+     "ci": [
+      0.3870166263775906,
+      0.6010561203257166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 27,
+     "black": 22,
+     "draw": 11,
+     "drawRate": 0.18333333333333332,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.5416666666666666,
+     "ci": [
+      0.41690844705923846,
+      0.6614103920676003
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 91.08333333333333,
+     "reasons": {
+      "move-limit": 17,
+      "captures": 7
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 6,
+     "draw": 8,
+     "drawRate": 0.3333333333333333,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7650000000000001
+  },
+  {
+   "id": "r3-h8-slide-surround-t4-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 7,
+     "black": 6,
+     "draw": 67,
+     "drawRate": 0.8375,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.50625,
+     "ci": [
+      0.39894387967428335,
+      0.6129833736224094
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 22,
+     "black": 26,
+     "draw": 12,
+     "drawRate": 0.2,
+     "avgPlies": 92.76666666666667,
+     "reasons": {
+      "move-limit": 53,
+      "captures": 7
+     },
+     "whiteScore": 0.4666666666666667,
+     "ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 13,
+     "draw": 1,
+     "drawRate": 0.041666666666666664,
+     "avgPlies": 94.54166666666667,
+     "reasons": {
+      "captures": 5,
+      "move-limit": 19
+     },
+     "strongScore": 0.9375,
+     "ci": [
+      0.7688333876424633,
+      0.9854336085071835
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 9,
+     "draw": 6,
+     "drawRate": 0.25,
+     "avgPlies": 95.33333333333333,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7629166666666666
+  },
+  {
+   "id": "r3-h12-step-surround-t5-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 24,
+     "black": 19,
+     "draw": 37,
+     "drawRate": 0.4625,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.53125,
+     "ci": [
+      0.4229900541971225,
+      0.6366462122863414
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 35,
+     "black": 20,
+     "draw": 5,
+     "drawRate": 0.08333333333333333,
+     "avgPlies": 93.08333333333333,
+     "reasons": {
+      "move-limit": 53,
+      "captures": 7
+     },
+     "whiteScore": 0.625,
+     "ci": [
+      0.49848312623478275,
+      0.7364733911457341
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 10,
+     "draw": 2,
+     "drawRate": 0.08333333333333333,
+     "avgPlies": 84.25,
+     "reasons": {
+      "move-limit": 17,
+      "captures": 7
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 12,
+     "draw": 5,
+     "drawRate": 0.20833333333333334,
+     "avgPlies": 95.875,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.8125,
+     "ci": [
+      0.6181206308478111,
+      0.9206415092590794
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7204166666666666
+  },
+  {
+   "id": "r3-h12-step-surround-t3-k0-black",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 19,
+     "black": 61,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.6625,
+     "reasons": {
+      "move-limit": 75,
+      "captures": 5
+     },
+     "whiteScore": 0.2375,
+     "ci": [
+      0.15764551183088749,
+      0.3414098497080144
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 21,
+     "black": 39,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 70.7,
+     "reasons": {
+      "move-limit": 29,
+      "captures": 31
+     },
+     "whiteScore": 0.35,
+     "ci": [
+      0.24167601723815488,
+      0.4763761619052249
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 55.875,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 94.41666666666667,
+     "reasons": {
+      "move-limit": 20,
+      "captures": 4
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7083333333333333
+  },
+  {
+   "id": "r3-h12-slide-surround-t5-k1-black",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 19,
+     "black": 61,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.375,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.2375,
+     "ci": [
+      0.15764551183088749,
+      0.3414098497080144
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 24,
+     "black": 36,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 77.43333333333334,
+     "reasons": {
+      "move-limit": 32,
+      "captures": 28
+     },
+     "whiteScore": 0.4,
+     "ci": [
+      0.28569303003765506,
+      0.5263417560579315
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 62.541666666666664,
+     "reasons": {
+      "captures": 18,
+      "move-limit": 6
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 91.91666666666667,
+     "reasons": {
+      "move-limit": 20,
+      "captures": 4
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.7083333333333331
+  },
+  {
+   "id": "r3-h6-slide-surround-t4-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 4,
+     "draw": 74,
+     "drawRate": 0.925,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.4875,
+     "ci": [
+      0.38107693944368337,
+      0.5950685539629311
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 22,
+     "black": 24,
+     "draw": 14,
+     "drawRate": 0.23333333333333334,
+     "avgPlies": 98.31666666666666,
+     "reasons": {
+      "move-limit": 57,
+      "captures": 3
+     },
+     "whiteScore": 0.48333333333333334,
+     "ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 8,
+     "black": 11,
+     "draw": 5,
+     "drawRate": 0.20833333333333334,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.8958333333333334,
+     "ci": [
+      0.715284126699009,
+      0.9671479174363856
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 6,
+     "draw": 10,
+     "drawRate": 0.4166666666666667,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6987499999999999
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t5-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 1,
+     "draw": 78,
+     "drawRate": 0.975,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.392972274311075,
+      0.607027725688925
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 32,
+     "black": 28,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 39.483333333333334,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.5333333333333333,
+     "ci": [
+      0.40893208671135106,
+      0.65372298459012
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 23.25,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 10,
+     "draw": 7,
+     "drawRate": 0.2916666666666667,
+     "avgPlies": 89.75,
+     "reasons": {
+      "move-limit": 16,
+      "captures": 8
+     },
+     "strongScore": 0.6458333333333334,
+     "ci": [
+      0.4469220085182375,
+      0.8045003235316448
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.69625
+  },
+  {
+   "id": "r3-h12-jump-sandwich-t4-k0-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 13,
+     "black": 6,
+     "draw": 61,
+     "drawRate": 0.7625,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.54375,
+     "ci": [
+      0.435109319927122,
+      0.6483814531497275
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 36,
+     "black": 24,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 30.8,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.6,
+     "ci": [
+      0.47365824394206846,
+      0.714306969962345
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 18.958333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 11,
+     "draw": 3,
+     "drawRate": 0.125,
+     "avgPlies": 77.125,
+     "reasons": {
+      "captures": 13,
+      "move-limit": 11
+     },
+     "strongScore": 0.7291666666666666,
+     "ci": [
+      0.5294728384090956,
+      0.8656193976692905
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6862500000000001
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t3-k0-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 0,
+     "draw": 78,
+     "drawRate": 0.975,
+     "avgPlies": 99.1125,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.5125,
+     "ci": [
+      0.4049314460370689,
+      0.6189230605563166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 31,
+     "black": 29,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 32.483333333333334,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5166666666666667,
+     "ci": [
+      0.39307594850843575,
+      0.6382515871422999
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 15,
+     "black": 9,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 17.375,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 11,
+     "draw": 9,
+     "drawRate": 0.375,
+     "avgPlies": 83.875,
+     "reasons": {
+      "captures": 11,
+      "move-limit": 13
+     },
+     "strongScore": 0.5625,
+     "ci": [
+      0.36940256543805056,
+      0.7383498625833276
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6837499999999999
+  },
+  {
+   "id": "r3-h12-slide-surround-t2-k1-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 20,
+     "black": 60,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 86.3,
+     "reasons": {
+      "captures": 24,
+      "move-limit": 56
+     },
+     "whiteScore": 0.25,
+     "ci": [
+      0.1680610581209431,
+      0.3548488100113445
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 22,
+     "black": 38,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 34.6,
+     "reasons": {
+      "captures": 56,
+      "move-limit": 4
+     },
+     "whiteScore": 0.36666666666666664,
+     "ci": [
+      0.2562073884620827,
+      0.4931723263320327
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 23.083333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 6,
+     "black": 18,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 48.791666666666664,
+     "reasons": {
+      "captures": 21,
+      "move-limit": 3
+     },
+     "strongScore": 0.75,
+     "ci": [
+      0.5510017468789357,
+      0.8800079652065766
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6833333333333332
+  },
+  {
+   "id": "r3-h12-step-surround-t2-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 21,
+     "black": 59,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 92.6625,
+     "reasons": {
+      "move-limit": 64,
+      "captures": 16
+     },
+     "whiteScore": 0.2625,
+     "ci": [
+      0.1785727122600286,
+      0.3681916624656446
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 37,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 47.55,
+     "reasons": {
+      "captures": 45,
+      "move-limit": 15
+     },
+     "whiteScore": 0.38333333333333336,
+     "ci": [
+      0.2708808958488824,
+      0.5098263545959686
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 30.541666666666668,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 81.125,
+     "reasons": {
+      "move-limit": 15,
+      "captures": 9
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6791666666666668
+  },
+  {
+   "id": "r3-h12-slide-surround-t2-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 20,
+     "black": 60,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 93.775,
+     "reasons": {
+      "captures": 10,
+      "move-limit": 70
+     },
+     "whiteScore": 0.25,
+     "ci": [
+      0.1680610581209431,
+      0.3548488100113445
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 26,
+     "black": 34,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 53.5,
+     "reasons": {
+      "move-limit": 13,
+      "captures": 47
+     },
+     "whiteScore": 0.43333333333333335,
+     "ci": [
+      0.31572200394400635,
+      0.5589678534530513
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 32.625,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 74.91666666666667,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.75,
+     "ci": [
+      0.5510017468789357,
+      0.8800079652065766
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6625
+  },
+  {
+   "id": "r3-h10-step-sandwich-t3-k0-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 10,
+     "black": 11,
+     "draw": 59,
+     "drawRate": 0.7375,
+     "avgPlies": 98.1625,
+     "reasons": {
+      "move-limit": 78,
+      "captures": 2
+     },
+     "whiteScore": 0.49375,
+     "ci": [
+      0.3870166263775906,
+      0.6010561203257166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 37,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 30.3,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.38333333333333336,
+     "ci": [
+      0.2708808958488824,
+      0.5098263545959686
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 17,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 7,
+     "draw": 8,
+     "drawRate": 0.3333333333333333,
+     "avgPlies": 79.91666666666667,
+     "reasons": {
+      "move-limit": 15,
+      "captures": 9
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6616666666666667
+  },
+  {
+   "id": "r3-h8-jump-sandwich-t5-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 4,
+     "black": 3,
+     "draw": 73,
+     "drawRate": 0.9125,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.50625,
+     "ci": [
+      0.39894387967428335,
+      0.6129833736224094
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 26,
+     "black": 30,
+     "draw": 4,
+     "drawRate": 0.06666666666666667,
+     "avgPlies": 70.43333333333334,
+     "reasons": {
+      "captures": 38,
+      "move-limit": 22
+     },
+     "whiteScore": 0.4666666666666667,
+     "ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 29.083333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 7,
+     "draw": 10,
+     "drawRate": 0.4166666666666667,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.4583333333333333,
+     "ci": [
+      0.2789105835168143,
+      0.6492544644689336
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6416666666666667
+  },
+  {
+   "id": "r3-h12-step-sandwich-t3-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 10,
+     "black": 12,
+     "draw": 58,
+     "drawRate": 0.725,
+     "avgPlies": 95.525,
+     "reasons": {
+      "move-limit": 75,
+      "captures": 5
+     },
+     "whiteScore": 0.4875,
+     "ci": [
+      0.38107693944368337,
+      0.5950685539629311
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 32,
+     "draw": 3,
+     "drawRate": 0.05,
+     "avgPlies": 30.016666666666666,
+     "reasons": {
+      "captures": 57,
+      "move-limit": 3
+     },
+     "whiteScore": 0.44166666666666665,
+     "ci": [
+      0.3233119479840226,
+      0.5670416772384028
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 15.875,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 12,
+     "draw": 4,
+     "drawRate": 0.16666666666666666,
+     "avgPlies": 66.29166666666667,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.6266666666666666
+  },
+  {
+   "id": "r3-h12-slide-surround-t3-k0-black",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 18,
+     "black": 62,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.8375,
+     "reasons": {
+      "move-limit": 74,
+      "captures": 6
+     },
+     "whiteScore": 0.225,
+     "ci": [
+      0.1473309016978239,
+      0.3278699532476924
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 30,
+     "black": 30,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 65.33333333333333,
+     "reasons": {
+      "move-limit": 24,
+      "captures": 36
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 49.708333333333336,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 87.45833333333333,
+     "reasons": {
+      "move-limit": 17,
+      "captures": 7
+     },
+     "strongScore": 0.75,
+     "ci": [
+      0.5510017468789357,
+      0.8800079652065766
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.5874999999999999
+  },
+  {
+   "id": "r3-h10-step-sandwich-t5-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 8,
+     "black": 10,
+     "draw": 62,
+     "drawRate": 0.775,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.4875,
+     "ci": [
+      0.38107693944368337,
+      0.5950685539629311
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 21,
+     "black": 34,
+     "draw": 5,
+     "drawRate": 0.08333333333333333,
+     "avgPlies": 51.85,
+     "reasons": {
+      "captures": 46,
+      "move-limit": 14
+     },
+     "whiteScore": 0.39166666666666666,
+     "ci": [
+      0.27826983045825626,
+      0.5181011878119626
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 24,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 5,
+     "black": 6,
+     "draw": 13,
+     "drawRate": 0.5416666666666666,
+     "avgPlies": 94.08333333333333,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.6458333333333334,
+     "ci": [
+      0.4469220085182375,
+      0.8045003235316448
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.5829166666666667
+  },
+  {
+   "id": "r3-h10-jump-sandwich-t3-k0-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 8,
+     "black": 7,
+     "draw": 65,
+     "drawRate": 0.8125,
+     "avgPlies": 99.0625,
+     "reasons": {
+      "move-limit": 78,
+      "captures": 2
+     },
+     "whiteScore": 0.50625,
+     "ci": [
+      0.39894387967428335,
+      0.6129833736224094
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 36,
+     "black": 23,
+     "draw": 1,
+     "drawRate": 0.016666666666666666,
+     "avgPlies": 30.633333333333333,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.6083333333333333,
+     "ci": [
+      0.48189881218803743,
+      0.7217301695417437
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 17.625,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 12,
+     "black": 5,
+     "draw": 7,
+     "drawRate": 0.2916666666666667,
+     "avgPlies": 70,
+     "reasons": {
+      "captures": 14,
+      "move-limit": 10
+     },
+     "strongScore": 0.7708333333333334,
+     "ci": [
+      0.5729311352888343,
+      0.8939960528038041
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.5587500000000002
+  },
+  {
+   "id": "r3-h10-jump-surround-t3-k0-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 3,
+     "draw": 76,
+     "drawRate": 0.95,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.4875,
+     "ci": [
+      0.38107693944368337,
+      0.5950685539629311
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 18,
+     "black": 17,
+     "draw": 25,
+     "drawRate": 0.4166666666666667,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.5083333333333333,
+     "ci": [
+      0.3851960191510546,
+      0.6304677486743131
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 10,
+     "draw": 3,
+     "drawRate": 0.125,
+     "avgPlies": 92.20833333333333,
+     "reasons": {
+      "move-limit": 18,
+      "captures": 6
+     },
+     "strongScore": 0.9375,
+     "ci": [
+      0.7688333876424633,
+      0.9854336085071835
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 4,
+     "draw": 16,
+     "drawRate": 0.6666666666666666,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.5237499999999999
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t2-k0-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 1,
+     "draw": 76,
+     "drawRate": 0.95,
+     "avgPlies": 99.7125,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.5125,
+     "ci": [
+      0.4049314460370689,
+      0.6189230605563166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 35,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 24.583333333333332,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.4166666666666667,
+     "ci": [
+      0.30064086487871833,
+      0.5427214568676039
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 11.666666666666666,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 14,
+     "draw": 3,
+     "drawRate": 0.125,
+     "avgPlies": 55.25,
+     "reasons": {
+      "captures": 20,
+      "move-limit": 4
+     },
+     "strongScore": 0.5625,
+     "ci": [
+      0.36940256543805056,
+      0.7383498625833276
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.5195833333333334
+  },
+  {
+   "id": "r3-h10-slide-surround-t2-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 14,
+     "black": 66,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 93.6,
+     "reasons": {
+      "move-limit": 69,
+      "captures": 11
+     },
+     "whiteScore": 0.175,
+     "ci": [
+      0.10720538981609888,
+      0.2725774387558749
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 20,
+     "black": 40,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 50.7,
+     "reasons": {
+      "captures": 54,
+      "move-limit": 6
+     },
+     "whiteScore": 0.3333333333333333,
+     "ci": [
+      0.2272909421592783,
+      0.459433701333366
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 28.541666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 67.45833333333333,
+     "reasons": {
+      "move-limit": 9,
+      "captures": 15
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.4999999999999999
+  },
+  {
+   "id": "r3-h6-jump-sandwich-t5-k0-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 1,
+     "draw": 77,
+     "drawRate": 0.9625,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.50625,
+     "ci": [
+      0.39894387967428335,
+      0.6129833736224094
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 20,
+     "draw": 15,
+     "drawRate": 0.25,
+     "avgPlies": 97.96666666666667,
+     "reasons": {
+      "move-limit": 56,
+      "captures": 4
+     },
+     "whiteScore": 0.5416666666666666,
+     "ci": [
+      0.41690844705923846,
+      0.6614103920676003
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 43.583333333333336,
+     "reasons": {
+      "captures": 22,
+      "move-limit": 2
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 3,
+     "black": 3,
+     "draw": 18,
+     "drawRate": 0.75,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.49750000000000016
+  },
+  {
+   "id": "r3-h6-step-sandwich-t2-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 1,
+     "draw": 76,
+     "drawRate": 0.95,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.5125,
+     "ci": [
+      0.4049314460370689,
+      0.6189230605563166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 31,
+     "draw": 6,
+     "drawRate": 0.1,
+     "avgPlies": 39.233333333333334,
+     "reasons": {
+      "captures": 52,
+      "move-limit": 8
+     },
+     "whiteScore": 0.43333333333333335,
+     "ci": [
+      0.31572200394400635,
+      0.5589678534530513
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 14.666666666666666,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 3,
+     "draw": 17,
+     "drawRate": 0.7083333333333334,
+     "avgPlies": 94.125,
+     "reasons": {
+      "move-limit": 20,
+      "captures": 4
+     },
+     "strongScore": 0.6041666666666666,
+     "ci": [
+      0.40757255692013183,
+      0.7720148231154982
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.48875
+  },
+  {
+   "id": "r3-h10-step-surround-t2-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 14,
+     "black": 66,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.575,
+     "reasons": {
+      "move-limit": 76,
+      "captures": 4
+     },
+     "whiteScore": 0.175,
+     "ci": [
+      0.10720538981609888,
+      0.2725774387558749
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 18,
+     "black": 42,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 58.88333333333333,
+     "reasons": {
+      "move-limit": 25,
+      "captures": 35
+     },
+     "whiteScore": 0.3,
+     "ci": [
+      0.19898010252726892,
+      0.42508946966390415
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 44.916666666666664,
+     "reasons": {
+      "move-limit": 6,
+      "captures": 18
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 16,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 94.41666666666667,
+     "reasons": {
+      "move-limit": 18,
+      "captures": 6
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.47916666666666663
+  },
+  {
+   "id": "r3-h12-step-surround-t4-k1-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 13,
+     "black": 67,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.5875,
+     "reasons": {
+      "move-limit": 77,
+      "captures": 3
+     },
+     "whiteScore": 0.1625,
+     "ci": [
+      0.09749727334375492,
+      0.2584310486348333
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 18,
+     "black": 42,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 67.7,
+     "reasons": {
+      "captures": 32,
+      "move-limit": 28
+     },
+     "whiteScore": 0.3,
+     "ci": [
+      0.19898010252726892,
+      0.42508946966390415
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 56.625,
+     "reasons": {
+      "captures": 17,
+      "move-limit": 7
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 94.625,
+     "reasons": {
+      "move-limit": 19,
+      "captures": 5
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.44166666666666643
+  },
+  {
+   "id": "r3-h12-jump-surround-t5-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 15,
+     "black": 65,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.1875,
+     "ci": [
+      0.11705207812728378,
+      0.2865852570380757
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 24,
+     "black": 36,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.4,
+     "ci": [
+      0.28569303003765506,
+      0.5263417560579315
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.625,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.43333333333333335
+  },
+  {
+   "id": "r3-h12-slide-surround-t3-k1-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 15,
+     "black": 65,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 95.15,
+     "reasons": {
+      "move-limit": 72,
+      "captures": 8
+     },
+     "whiteScore": 0.1875,
+     "ci": [
+      0.11705207812728378,
+      0.2865852570380757
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 22,
+     "black": 38,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 53.516666666666666,
+     "reasons": {
+      "captures": 48,
+      "move-limit": 12
+     },
+     "whiteScore": 0.36666666666666664,
+     "ci": [
+      0.2562073884620827,
+      0.4931723263320327
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 14,
+     "black": 10,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 35.875,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 3,
+     "black": 21,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 80.29166666666667,
+     "reasons": {
+      "move-limit": 14,
+      "captures": 10
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.43333333333333335
+  },
+  {
+   "id": "r3-h6-step-surround-t3-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 1,
+     "draw": 78,
+     "drawRate": 0.975,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.392972274311075,
+      0.607027725688925
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 16,
+     "black": 16,
+     "draw": 28,
+     "drawRate": 0.4666666666666667,
+     "avgPlies": 95.71666666666667,
+     "reasons": {
+      "move-limit": 55,
+      "captures": 5
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 6,
+     "black": 5,
+     "draw": 13,
+     "drawRate": 0.5416666666666666,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.7291666666666666,
+     "ci": [
+      0.5294728384090956,
+      0.8656193976692905
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 5,
+     "black": 4,
+     "draw": 15,
+     "drawRate": 0.625,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.6458333333333334,
+     "ci": [
+      0.4469220085182375,
+      0.8045003235316448
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.4225
+  },
+  {
+   "id": "r3-h12-slide-surround-t4-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 12,
+     "black": 68,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.0625,
+     "reasons": {
+      "move-limit": 78,
+      "captures": 2
+     },
+     "whiteScore": 0.15,
+     "ci": [
+      0.08793954037414209,
+      0.2441342750110605
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 31,
+     "black": 29,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 75.1,
+     "reasons": {
+      "move-limit": 31,
+      "captures": 29
+     },
+     "whiteScore": 0.5166666666666667,
+     "ci": [
+      0.39307594850843575,
+      0.6382515871422999
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 60.208333333333336,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 89.33333333333333,
+     "reasons": {
+      "move-limit": 18,
+      "captures": 6
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.4041666666666668
+  },
+  {
+   "id": "r3-h10-slide-surround-t5-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 11,
+     "black": 69,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.1375,
+     "ci": [
+      0.07854633679551142,
+      0.22967297199630554
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 28,
+     "black": 32,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 91.78333333333333,
+     "reasons": {
+      "move-limit": 49,
+      "captures": 11
+     },
+     "whiteScore": 0.4666666666666667,
+     "ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 70.54166666666667,
+     "reasons": {
+      "move-limit": 10,
+      "captures": 14
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.625,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.38750000000000007
+  },
+  {
+   "id": "r3-h10-step-sandwich-t5-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 12,
+     "black": 68,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.15,
+     "ci": [
+      0.08793954037414209,
+      0.2441342750110605
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 33,
+     "black": 27,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 52.88333333333333,
+     "reasons": {
+      "captures": 45,
+      "move-limit": 15
+     },
+     "whiteScore": 0.55,
+     "ci": [
+      0.42491714548981496,
+      0.6690654614623918
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 23.291666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 93.5,
+     "reasons": {
+      "move-limit": 19,
+      "captures": 5
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.3833333333333335
+  },
+  {
+   "id": "r3-h10-slide-surround-t5-k1-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 13,
+     "black": 67,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.1625,
+     "ci": [
+      0.09749727334375492,
+      0.2584310486348333
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 23,
+     "black": 37,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 83.6,
+     "reasons": {
+      "move-limit": 42,
+      "captures": 18
+     },
+     "whiteScore": 0.38333333333333336,
+     "ci": [
+      0.2708808958488824,
+      0.5098263545959686
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 75.79166666666667,
+     "reasons": {
+      "move-limit": 11,
+      "captures": 13
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 94.16666666666667,
+     "reasons": {
+      "move-limit": 20,
+      "captures": 4
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.37916666666666654
+  },
+  {
+   "id": "r3-h10-slide-sandwich-t3-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 0,
+     "draw": 80,
+     "drawRate": 1,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.392972274311075,
+      0.607027725688925
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 24,
+     "black": 36,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 27.8,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.4,
+     "ci": [
+      0.28569303003765506,
+      0.5263417560579315
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 18.041666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 11,
+     "draw": 5,
+     "drawRate": 0.20833333333333334,
+     "avgPlies": 79.70833333333333,
+     "reasons": {
+      "move-limit": 13,
+      "captures": 11
+     },
+     "strongScore": 0.4791666666666667,
+     "ci": [
+      0.2964516075087738,
+      0.6676309164841003
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.37708333333333344
+  },
+  {
+   "id": "r3-h10-jump-sandwich-t5-k0-black",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 10,
+     "black": 70,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.125,
+     "ci": [
+      0.06933483036777514,
+      0.2150299718306562
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 26,
+     "black": 34,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 49.81666666666667,
+     "reasons": {
+      "captures": 54,
+      "move-limit": 6
+     },
+     "whiteScore": 0.43333333333333335,
+     "ci": [
+      0.31572200394400635,
+      0.5589678534530513
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 24.083333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 96.16666666666667,
+     "reasons": {
+      "move-limit": 21,
+      "captures": 3
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.37083333333333335
+  },
+  {
+   "id": "r3-h10-step-sandwich-t5-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 12,
+     "black": 68,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.15,
+     "ci": [
+      0.08793954037414209,
+      0.2441342750110605
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 16,
+     "black": 44,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 45.61666666666667,
+     "reasons": {
+      "captures": 52,
+      "move-limit": 8
+     },
+     "whiteScore": 0.26666666666666666,
+     "ci": [
+      0.17132496487078852,
+      0.3900895360189135
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 22.375,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 88.875,
+     "reasons": {
+      "captures": 7,
+      "move-limit": 17
+     },
+     "strongScore": 0.75,
+     "ci": [
+      0.5510017468789357,
+      0.8800079652065766
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.36250000000000016
+  },
+  {
+   "id": "r3-h12-step-sandwich-t2-k0-black",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 13,
+     "black": 67,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 88.6875,
+     "reasons": {
+      "captures": 15,
+      "move-limit": 65
+     },
+     "whiteScore": 0.1625,
+     "ci": [
+      0.09749727334375492,
+      0.2584310486348333
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 27,
+     "black": 33,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 20.15,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.45,
+     "ci": [
+      0.33093453853760824,
+      0.575082854510185
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 14.958333333333334,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 56.958333333333336,
+     "reasons": {
+      "captures": 19,
+      "move-limit": 5
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.3374999999999998
+  },
+  {
+   "id": "r3-h10-slide-surround-t3-k1-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 10,
+     "black": 70,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.05,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.125,
+     "ci": [
+      0.06933483036777514,
+      0.2150299718306562
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 35,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 59.85,
+     "reasons": {
+      "captures": 43,
+      "move-limit": 17
+     },
+     "whiteScore": 0.4166666666666667,
+     "ci": [
+      0.30064086487871833,
+      0.5427214568676039
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 50.125,
+     "reasons": {
+      "captures": 20,
+      "move-limit": 4
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 82.16666666666667,
+     "reasons": {
+      "move-limit": 14,
+      "captures": 10
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.3291666666666666
+  },
+  {
+   "id": "r3-h8-slide-surround-t4-k1-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 8,
+     "black": 72,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.1,
+     "ci": [
+      0.05154699917768554,
+      0.18510878983397458
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 35,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 81.15,
+     "reasons": {
+      "move-limit": 39,
+      "captures": 21
+     },
+     "whiteScore": 0.4166666666666667,
+     "ci": [
+      0.30064086487871833,
+      0.5427214568676039
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 75,
+     "reasons": {
+      "move-limit": 13,
+      "captures": 11
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.79166666666667,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.31666666666666654
+  },
+  {
+   "id": "r3-h10-jump-surround-t5-k0-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 3,
+     "draw": 75,
+     "drawRate": 0.9375,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.49375,
+     "ci": [
+      0.3870166263775906,
+      0.6010561203257166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 14,
+     "black": 23,
+     "draw": 23,
+     "drawRate": 0.38333333333333336,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.425,
+     "ci": [
+      0.3081649016859858,
+      0.550861187885704
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 7,
+     "draw": 6,
+     "drawRate": 0.25,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 2,
+     "black": 1,
+     "draw": 21,
+     "drawRate": 0.875,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5625,
+     "ci": [
+      0.36940256543805056,
+      0.7383498625833276
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.3012499999999999
+  },
+  {
+   "id": "r3-h12-step-sandwich-t4-k0-black",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 12,
+     "black": 68,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.95,
+     "reasons": {
+      "move-limit": 78,
+      "captures": 2
+     },
+     "whiteScore": 0.15,
+     "ci": [
+      0.08793954037414209,
+      0.2441342750110605
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 26,
+     "black": 34,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 33.78333333333333,
+     "reasons": {
+      "captures": 57,
+      "move-limit": 3
+     },
+     "whiteScore": 0.43333333333333335,
+     "ci": [
+      0.31572200394400635,
+      0.5589678534530513
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 19.625,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 79.08333333333333,
+     "reasons": {
+      "captures": 9,
+      "move-limit": 15
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.30000000000000016
+  },
+  {
+   "id": "r3-h12-step-surround-t2-k1-black",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 9,
+     "black": 71,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 87.725,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 57
+     },
+     "whiteScore": 0.1125,
+     "ci": [
+      0.06032618694827016,
+      0.20018410865677552
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 21,
+     "black": 39,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 48.95,
+     "reasons": {
+      "captures": 49,
+      "move-limit": 11
+     },
+     "whiteScore": 0.35,
+     "ci": [
+      0.24167601723815488,
+      0.4763761619052249
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 24.583333333333332,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 20,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 72.45833333333333,
+     "reasons": {
+      "captures": 12,
+      "move-limit": 12
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.22916666666666655
+  },
+  {
+   "id": "r3-h10-jump-sandwich-t3-k0-black",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 10,
+     "black": 70,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.125,
+     "ci": [
+      0.06933483036777514,
+      0.2150299718306562
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 28,
+     "black": 32,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 27.4,
+     "reasons": {
+      "move-limit": 1,
+      "captures": 59
+     },
+     "whiteScore": 0.4666666666666667,
+     "ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 17.208333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 67.625,
+     "reasons": {
+      "captures": 16,
+      "move-limit": 8
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.225
+  },
+  {
+   "id": "r3-h8-slide-surround-t4-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 6,
+     "black": 74,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.075,
+     "ci": [
+      0.03482477485108787,
+      0.15412200097380097
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 32,
+     "black": 28,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 87.31666666666666,
+     "reasons": {
+      "move-limit": 45,
+      "captures": 15
+     },
+     "whiteScore": 0.5333333333333333,
+     "ci": [
+      0.40893208671135106,
+      0.65372298459012
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 13,
+     "black": 11,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 80.625,
+     "reasons": {
+      "move-limit": 16,
+      "captures": 8
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.15833333333333346
+  },
+  {
+   "id": "r3-h10-step-sandwich-t4-k1-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 10,
+     "black": 70,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.025,
+     "reasons": {
+      "move-limit": 79,
+      "captures": 1
+     },
+     "whiteScore": 0.125,
+     "ci": [
+      0.06933483036777514,
+      0.2150299718306562
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 6,
+     "black": 54,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 31.7,
+     "reasons": {
+      "captures": 56,
+      "move-limit": 4
+     },
+     "whiteScore": 0.1,
+     "ci": [
+      0.04664219945723587,
+      0.20149694492511044
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 8,
+     "black": 16,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 22.25,
+     "reasons": {
+      "captures": 23,
+      "move-limit": 1
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 6,
+     "black": 18,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 73.33333333333333,
+     "reasons": {
+      "move-limit": 12,
+      "captures": 12
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.14999999999999983
+  },
+  {
+   "id": "r3-h8-jump-surround-t3-k0-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 1,
+     "draw": 79,
+     "drawRate": 0.9875,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.49375,
+     "ci": [
+      0.3870166263775906,
+      0.6010561203257166
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 8,
+     "black": 7,
+     "draw": 45,
+     "drawRate": 0.75,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.5083333333333333,
+     "ci": [
+      0.3851960191510546,
+      0.6304677486743131
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 5,
+     "black": 4,
+     "draw": 15,
+     "drawRate": 0.625,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.6875,
+     "ci": [
+      0.4875206539862531,
+      0.8357366300778812
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 0,
+     "black": 2,
+     "draw": 22,
+     "drawRate": 0.9166666666666666,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.14708333333333343
+  },
+  {
+   "id": "r3-h10-step-sandwich-t3-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 6,
+     "black": 74,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.15,
+     "reasons": {
+      "move-limit": 76,
+      "captures": 4
+     },
+     "whiteScore": 0.075,
+     "ci": [
+      0.03482477485108787,
+      0.15412200097380097
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 27,
+     "black": 33,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 26.95,
+     "reasons": {
+      "captures": 58,
+      "move-limit": 2
+     },
+     "whiteScore": 0.45,
+     "ci": [
+      0.33093453853760824,
+      0.575082854510185
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 16.875,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 71.75,
+     "reasons": {
+      "captures": 13,
+      "move-limit": 11
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.1375000000000001
+  },
+  {
+   "id": "r3-h10-step-surround-t2-k1-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 6,
+     "black": 74,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 93.6125,
+     "reasons": {
+      "move-limit": 68,
+      "captures": 12
+     },
+     "whiteScore": 0.075,
+     "ci": [
+      0.03482477485108787,
+      0.15412200097380097
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 15,
+     "black": 45,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 55.266666666666666,
+     "reasons": {
+      "move-limit": 18,
+      "captures": 42
+     },
+     "whiteScore": 0.25,
+     "ci": [
+      0.1577638557841185,
+      0.372323109454848
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 32.166666666666664,
+     "reasons": {
+      "captures": 22,
+      "move-limit": 2
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 80,
+     "reasons": {
+      "captures": 9,
+      "move-limit": 15
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.11666666666666678
+  },
+  {
+   "id": "r3-h12-jump-surround-t5-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 6,
+     "black": 74,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.075,
+     "ci": [
+      0.03482477485108787,
+      0.15412200097380097
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 12,
+     "black": 48,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.2,
+     "reasons": {
+      "move-limit": 58,
+      "captures": 2
+     },
+     "whiteScore": 0.2,
+     "ci": [
+      0.11828389736858964,
+      0.3178204609181701
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.20833333333333,
+     "reasons": {
+      "move-limit": 21,
+      "captures": 3
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 20,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.11666666666666672
+  },
+  {
+   "id": "r3-h6-slide-surround-t3-k1-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 77,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0375,
+     "ci": [
+      0.012834336300788757,
+      0.10454891974394322
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 17,
+     "black": 43,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 81.28333333333333,
+     "reasons": {
+      "move-limit": 41,
+      "captures": 19
+     },
+     "whiteScore": 0.2833333333333333,
+     "ci": [
+      0.1850667860430859,
+      0.40767525049735165
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 80.54166666666667,
+     "reasons": {
+      "move-limit": 13,
+      "captures": 11
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 8,
+     "black": 16,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.79166666666667,
+     "reasons": {
+      "move-limit": 20,
+      "captures": 4
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.1083333333333332
+  },
+  {
+   "id": "r3-h8-step-sandwich-t4-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 5,
+     "black": 75,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0625,
+     "ci": [
+      0.026988977697985535,
+      0.1381032915335177
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 29,
+     "black": 31,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 72.01666666666667,
+     "reasons": {
+      "move-limit": 25,
+      "captures": 35
+     },
+     "whiteScore": 0.48333333333333334,
+     "ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 20.5,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 96.08333333333333,
+     "reasons": {
+      "move-limit": 22,
+      "captures": 2
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.1
+  },
+  {
+   "id": "r3-h12-jump-sandwich-t4-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 6,
+     "black": 74,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.475,
+     "reasons": {
+      "move-limit": 78,
+      "captures": 2
+     },
+     "whiteScore": 0.075,
+     "ci": [
+      0.03482477485108787,
+      0.15412200097380097
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 35,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 33.45,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.4166666666666667,
+     "ci": [
+      0.30064086487871833,
+      0.5427214568676039
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 18.916666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 83.625,
+     "reasons": {
+      "move-limit": 14,
+      "captures": 10
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.09583333333333341
+  },
+  {
+   "id": "r3-h10-jump-sandwich-t5-k1-draw",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 77,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0375,
+     "ci": [
+      0.012834336300788757,
+      0.10454891974394322
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 16,
+     "black": 44,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 44,
+     "reasons": {
+      "captures": 58,
+      "move-limit": 2
+     },
+     "whiteScore": 0.26666666666666666,
+     "ci": [
+      0.17132496487078852,
+      0.3900895360189135
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 25.583333333333332,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 78.875,
+     "reasons": {
+      "captures": 12,
+      "move-limit": 12
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.08749999999999983
+  },
+  {
+   "id": "r3-h10-jump-sandwich-t4-k1-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 7,
+     "black": 73,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.4,
+     "reasons": {
+      "captures": 3,
+      "move-limit": 77
+     },
+     "whiteScore": 0.0875,
+     "ci": [
+      0.04303145464743989,
+      0.1697698277708346
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 6,
+     "black": 54,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 29.8,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.1,
+     "ci": [
+      0.04664219945723587,
+      0.20149694492511044
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 20.125,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 79.625,
+     "reasons": {
+      "captures": 13,
+      "move-limit": 11
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": 0.0708333333333335
+  },
+  {
+   "id": "r3-h12-jump-surround-t4-k1-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 4,
+     "black": 76,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.05,
+     "ci": [
+      0.01961323712729557,
+      0.121624525510822
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 11,
+     "black": 49,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.38333333333334,
+     "reasons": {
+      "move-limit": 56,
+      "captures": 4
+     },
+     "whiteScore": 0.18333333333333332,
+     "ci": [
+      0.1055768903713613,
+      0.29919993226466285
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 79.41666666666667,
+     "reasons": {
+      "move-limit": 14,
+      "captures": 10
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 2,
+     "black": 22,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": 0.0416666666666666
+  },
+  {
+   "id": "r3-h10-jump-surround-t2-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 4,
+     "black": 76,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.05,
+     "ci": [
+      0.01961323712729557,
+      0.121624525510822
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 12,
+     "black": 48,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.13333333333334,
+     "reasons": {
+      "captures": 4,
+      "move-limit": 56
+     },
+     "whiteScore": 0.2,
+     "ci": [
+      0.11828389736858964,
+      0.3178204609181701
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 78.125,
+     "reasons": {
+      "move-limit": 12,
+      "captures": 12
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 20,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -8.326672684688674e-17
+  },
+  {
+   "id": "r3-h12-jump-sandwich-t3-k1-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 11,
+     "black": 69,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.2875,
+     "reasons": {
+      "move-limit": 76,
+      "captures": 4
+     },
+     "whiteScore": 0.1375,
+     "ci": [
+      0.07854633679551142,
+      0.22967297199630554
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 2,
+     "black": 58,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 21.633333333333333,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.03333333333333333,
+     "ci": [
+      0.009189126490150246,
+      0.11363987528925378
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 14.916666666666666,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 4,
+     "black": 20,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 61.125,
+     "reasons": {
+      "captures": 19,
+      "move-limit": 5
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.049999999999999906
+  },
+  {
+   "id": "r3-h10-jump-surround-t3-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 78,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.025,
+     "ci": [
+      0.006882748898125228,
+      0.08664600055322111
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 20,
+     "black": 40,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.3333333333333333,
+     "ci": [
+      0.2272909421592783,
+      0.459433701333366
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 85.91666666666667,
+     "reasons": {
+      "move-limit": 16,
+      "captures": 8
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 2,
+     "black": 22,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.054166666666666446
+  },
+  {
+   "id": "r3-h10-step-surround-t3-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 77,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 98.125,
+     "reasons": {
+      "move-limit": 76,
+      "captures": 4
+     },
+     "whiteScore": 0.0375,
+     "ci": [
+      0.012834336300788757,
+      0.10454891974394322
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 25,
+     "black": 35,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 69.61666666666666,
+     "reasons": {
+      "captures": 28,
+      "move-limit": 32
+     },
+     "whiteScore": 0.4166666666666667,
+     "ci": [
+      0.30064086487871833,
+      0.5427214568676039
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 57.583333333333336,
+     "reasons": {
+      "captures": 19,
+      "move-limit": 5
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 6,
+     "black": 18,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 96.91666666666667,
+     "reasons": {
+      "move-limit": 21,
+      "captures": 3
+     },
+     "strongScore": 0.5,
+     "ci": [
+      0.31427131627763083,
+      0.6857286837223692
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.05833333333333349
+  },
+  {
+   "id": "r3-h6-step-sandwich-t2-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 77,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0375,
+     "ci": [
+      0.012834336300788757,
+      0.10454891974394322
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 29,
+     "black": 31,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 33.13333333333333,
+     "reasons": {
+      "captures": 53,
+      "move-limit": 7
+     },
+     "whiteScore": 0.48333333333333334,
+     "ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 10,
+     "black": 14,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 14.75,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9166666666666666,
+     "ci": [
+      0.741507847985494,
+      0.9768416721570266
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 2,
+     "black": 22,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 84.5,
+     "reasons": {
+      "move-limit": 18,
+      "captures": 6
+     },
+     "strongScore": 0.5,
+     "ci": [
+      0.31427131627763083,
+      0.6857286837223692
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.07916666666666686
+  },
+  {
+   "id": "r3-h10-jump-surround-t4-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 3,
+     "black": 77,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0375,
+     "ci": [
+      0.012834336300788757,
+      0.10454891974394322
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 14,
+     "black": 46,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.23333333333333334,
+     "ci": [
+      0.1443943161843107,
+      0.3543651134039202
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 3,
+     "black": 21,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.07916666666666686
+  },
+  {
+   "id": "r3-h12-step-sandwich-t2-k1-draw",
+   "gen": 3,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 13,
+     "black": 67,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 79.7375,
+     "reasons": {
+      "captures": 24,
+      "move-limit": 56
+     },
+     "whiteScore": 0.1625,
+     "ci": [
+      0.09749727334375492,
+      0.2584310486348333
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 1,
+     "black": 59,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 16.35,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.016666666666666666,
+     "ci": [
+      0.002948083860873682,
+      0.08855338226779477
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 11.791666666666666,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 1,
+     "black": 23,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 37.666666666666664,
+     "reasons": {
+      "move-limit": 3,
+      "captures": 21
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.09999999999999995
+  },
+  {
+   "id": "r3-h6-slide-surround-t2-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 2,
+     "black": 78,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 97.0375,
+     "reasons": {
+      "move-limit": 76,
+      "captures": 4
+     },
+     "whiteScore": 0.025,
+     "ci": [
+      0.006882748898125228,
+      0.08664600055322111
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 15,
+     "black": 45,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 63.38333333333333,
+     "reasons": {
+      "captures": 37,
+      "move-limit": 23
+     },
+     "whiteScore": 0.25,
+     "ci": [
+      0.1577638557841185,
+      0.372323109454848
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 61.708333333333336,
+     "reasons": {
+      "move-limit": 8,
+      "captures": 16
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 5,
+     "black": 19,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 86.79166666666667,
+     "reasons": {
+      "move-limit": 15,
+      "captures": 9
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.1166666666666665
+  },
+  {
+   "id": "r3-h6-step-surround-t2-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 79,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0125,
+     "ci": [
+      0.002209918618306224,
+      0.06746432423965451
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 14,
+     "black": 46,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 95,
+     "reasons": {
+      "move-limit": 56,
+      "captures": 4
+     },
+     "whiteScore": 0.23333333333333334,
+     "ci": [
+      0.1443943161843107,
+      0.3543651134039202
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 6,
+     "black": 18,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 78.75,
+     "reasons": {
+      "captures": 7,
+      "move-limit": 17
+     },
+     "strongScore": 0.75,
+     "ci": [
+      0.5510017468789357,
+      0.8800079652065766
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 5,
+     "black": 19,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 99.75,
+     "reasons": {
+      "move-limit": 23,
+      "captures": 1
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.13333333333333322
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t3-k0-black",
+   "gen": 1,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 80,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0,
+     "ci": [
+      -3.469446951953614e-18,
+      0.0458197362645751
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 30,
+     "black": 30,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 31.2,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 12,
+     "black": 12,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 21,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 1,
+     "ci": [
+      0.8620194241710247,
+      1
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 16,
+     "black": 8,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 75.5,
+     "reasons": {
+      "captures": 15,
+      "move-limit": 9
+     },
+     "strongScore": 0.5,
+     "ci": [
+      0.31427131627763083,
+      0.6857286837223692
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.15
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t5-k0-black",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 80,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0,
+     "ci": [
+      -3.469446951953614e-18,
+      0.0458197362645751
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 30,
+     "black": 30,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 36.666666666666664,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.5,
+     "ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 11,
+     "black": 13,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 22.291666666666668,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.9583333333333334,
+     "ci": [
+      0.7975777375115778,
+      0.992606734645195
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 91.66666666666667,
+     "reasons": {
+      "captures": 10,
+      "move-limit": 14
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.15
+  },
+  {
+   "id": "r3-h8-step-sandwich-t2-k1-draw",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 79,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 88.5125,
+     "reasons": {
+      "move-limit": 67,
+      "captures": 13
+     },
+     "whiteScore": 0.0125,
+     "ci": [
+      0.002209918618306224,
+      0.06746432423965451
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 2,
+     "black": 58,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 19.366666666666667,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.03333333333333333,
+     "ci": [
+      0.009189126490150246,
+      0.11363987528925378
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 9,
+     "black": 15,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 10.791666666666666,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.875,
+     "ci": [
+      0.6899571185214243,
+      0.9565574496068442
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 3,
+     "black": 21,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 57.208333333333336,
+     "reasons": {
+      "captures": 17,
+      "move-limit": 7
+     },
+     "strongScore": 0.5416666666666666,
+     "ci": [
+      0.35074553553106635,
+      0.7210894164831857
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.1541666666666666
+  },
+  {
+   "id": "r3-h12-slide-sandwich-t3-k1-draw",
+   "gen": 2,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 79,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0125,
+     "ci": [
+      0.002209918618306224,
+      0.06746432423965451
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 3,
+     "black": 57,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 21.05,
+     "reasons": {
+      "captures": 60
+     },
+     "whiteScore": 0.05,
+     "ci": [
+      0.01714919117914121,
+      0.13700734625099836
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 7,
+     "black": 17,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 14.541666666666666,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.7916666666666666,
+     "ci": [
+      0.5952915551476452,
+      0.9075531089521192
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 3,
+     "black": 21,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 65.41666666666667,
+     "reasons": {
+      "move-limit": 6,
+      "captures": 18
+     },
+     "strongScore": 0.625,
+     "ci": [
+      0.42709619037907065,
+      0.7884086656636855
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.1541666666666666
+  },
+  {
+   "id": "r3-h6-slide-sandwich-t3-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 80,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0,
+     "ci": [
+      -3.469446951953614e-18,
+      0.0458197362645751
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 6,
+     "black": 54,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 31,
+     "reasons": {
+      "captures": 59,
+      "move-limit": 1
+     },
+     "whiteScore": 0.1,
+     "ci": [
+      0.04664219945723587,
+      0.20149694492511044
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 8,
+     "black": 16,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 17.5,
+     "reasons": {
+      "captures": 24
+     },
+     "strongScore": 0.8333333333333334,
+     "ci": [
+      0.6414652961213058,
+      0.9332143199927109
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 6,
+     "black": 18,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 86.70833333333333,
+     "reasons": {
+      "captures": 7,
+      "move-limit": 17
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 13,
+    "legalOpenings": 37
+   },
+   "fitness": -0.19166666666666662
+  },
+  {
+   "id": "r3-h8-jump-surround-t5-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 1,
+     "black": 79,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0.0125,
+     "ci": [
+      0.002209918618306224,
+      0.06746432423965451
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 8,
+     "black": 52,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.13333333333333333,
+     "ci": [
+      0.06914026978309641,
+      0.24165394590072103
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 5,
+     "black": 19,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.7083333333333334,
+     "ci": [
+      0.508319363412903,
+      0.8508553966583573
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 2,
+     "black": 22,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.21666666666666654
+  },
+  {
+   "id": "r3-h8-jump-surround-t5-k1-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 80,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0,
+     "ci": [
+      -3.469446951953614e-18,
+      0.0458197362645751
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 4,
+     "black": 56,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.06666666666666667,
+     "ci": [
+      0.02622827414319792,
+      0.15925579893767722
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 4,
+     "black": 20,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.6666666666666666,
+     "ci": [
+      0.4670595949408046,
+      0.8202802131162036
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 2,
+     "black": 22,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5833333333333334,
+     "ci": [
+      0.3883433764938864,
+      0.7553265275346177
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.275
+  },
+  {
+   "id": "r3-h6-jump-surround-t4-k0-black",
+   "gen": 0,
+   "metrics": {
+    "eq-d2": {
+     "n": 80,
+     "white": 0,
+     "black": 80,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 80
+     },
+     "whiteScore": 0,
+     "ci": [
+      -3.469446951953614e-18,
+      0.0458197362645751
+     ]
+    },
+    "eq-d3": {
+     "n": 60,
+     "white": 1,
+     "black": 59,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 60
+     },
+     "whiteScore": 0.016666666666666666,
+     "ci": [
+      0.002948083860873682,
+      0.08855338226779477
+     ]
+    },
+    "skill-d3-d1": {
+     "n": 24,
+     "white": 0,
+     "black": 24,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5,
+     "ci": [
+      0.31427131627763083,
+      0.6857286837223692
+     ]
+    },
+    "skill-d3-d2": {
+     "n": 24,
+     "white": 0,
+     "black": 24,
+     "draw": 0,
+     "drawRate": 0,
+     "avgPlies": 100,
+     "reasons": {
+      "move-limit": 24
+     },
+     "strongScore": 0.5,
+     "ci": [
+      0.31427131627763083,
+      0.6857286837223692
+     ]
+    },
+    "viableOpenings": 37,
+    "legalOpenings": 37
+   },
+   "fitness": -0.4
+  }
+ ]
+}

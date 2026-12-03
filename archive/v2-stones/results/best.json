@@ -1,0 +1,116 @@
+{
+ "id": "r3-h12-slide-surround-t4-k0-draw",
+ "rules": {
+  "radius": 3,
+  "hand": 12,
+  "move": "slide",
+  "capture": "surround",
+  "target": 4,
+  "komi": 0,
+  "tie": "draw",
+  "maxPlies": 100
+ },
+ "description": [
+  "Hexagonal board with 37 cells (4 cells per side). The board starts empty. White moves first.",
+  "Each player has 12 stones in hand.",
+  "On your turn, do one of two things: place a stone from your hand on any empty cell, or move one of your stones on the board any distance in a straight line, until the next stone or the edge.",
+  "Capture: an enemy group (stones joined through neighbouring cells) with no empty neighbouring cell is removed, as in Go. If your own group has no empty neighbouring cell after your move, it is removed too, but that does not count as a capture.",
+  "The first player to capture 4 stones wins.",
+  "If you cannot move, you lose. After 100 moves in total, more captures wins, then more stones on the board; if both are equal, the game is a draw."
+ ],
+ "metrics": {
+  "eq-d1": {
+   "n": 1000,
+   "white": 454,
+   "black": 468,
+   "draw": 78,
+   "drawRate": 0.078,
+   "avgPlies": 63.046,
+   "reasons": {
+    "captures": 730,
+    "move-limit": 270
+   },
+   "whiteScore": 0.493,
+   "ci": [
+    0.4620988422512973,
+    0.5239547343289122
+   ]
+  },
+  "eq-d2": {
+   "n": 1500,
+   "white": 366,
+   "black": 393,
+   "draw": 741,
+   "drawRate": 0.494,
+   "avgPlies": 99.19133333333333,
+   "reasons": {
+    "move-limit": 1473,
+    "captures": 27
+   },
+   "whiteScore": 0.491,
+   "ci": [
+    0.4657559231812293,
+    0.5162900582572413
+   ]
+  },
+  "eq-d3": {
+   "n": 1500,
+   "white": 710,
+   "black": 747,
+   "draw": 43,
+   "drawRate": 0.028666666666666667,
+   "avgPlies": 71.064,
+   "reasons": {
+    "captures": 793,
+    "move-limit": 707
+   },
+   "whiteScore": 0.4876666666666667,
+   "ci": [
+    0.46243469070098414,
+    0.5129616542332165
+   ]
+  },
+  "skill-d3-d1": {
+   "n": 300,
+   "white": 141,
+   "black": 146,
+   "draw": 13,
+   "drawRate": 0.043333333333333335,
+   "avgPlies": 60.086666666666666,
+   "reasons": {
+    "captures": 223,
+    "move-limit": 77
+   },
+   "strongScore": 0.945,
+   "ci": [
+    0.913128715614888,
+    0.9656186316871271
+   ]
+  },
+  "skill-d3-d2": {
+   "n": 300,
+   "white": 142,
+   "black": 124,
+   "draw": 34,
+   "drawRate": 0.11333333333333333,
+   "avgPlies": 92.99666666666667,
+   "reasons": {
+    "move-limit": 244,
+    "captures": 56
+   },
+   "strongScore": 0.78,
+   "ci": [
+    0.7297464012422271,
+    0.8231732779590409
+   ]
+  },
+  "viableOpenings": 37,
+  "legalOpenings": 37
+ },
+ "search": {
+  "ruleSetsScreened": 88,
+  "generations": 4,
+  "gamesPlayed": 34544,
+  "repo": "https://github.com/T-R3x3r/balanced-game-search"
+ }
+}

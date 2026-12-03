@@ -1,0 +1,141 @@
+{
+ "name": "Crossing",
+ "id": "n8-R-T-full-any",
+ "rules": {
+  "size": 8,
+  "front": "R",
+  "back": "T",
+  "pattern": "full",
+  "scorers": "any",
+  "maxPlies": 120
+ },
+ "description": [
+  "8 x 8 board. White moves first.",
+  "Each side starts with a front row of 8 Runners and a back row of 8 Towers.",
+  "Runner: one step forward, or one step diagonally forward (captures diagonally).",
+  "Tower: slides up to 2 squares up, down, left or right.",
+  "Capture by moving onto an enemy piece.",
+  "Win by moving any piece onto the far row.",
+  "You also win if your opponent has no legal move. After 120 moves in total the game is a draw."
+ ],
+ "pieces": {
+  "R": "Runner",
+  "P": "Pawn",
+  "G": "Guard",
+  "W": "Walker",
+  "S": "Slant",
+  "J": "Jumper",
+  "L": "Lancer",
+  "T": "Tower"
+ },
+ "metrics": {
+  "eq-d1": {
+   "n": 1000,
+   "white": 502,
+   "black": 498,
+   "draw": 0,
+   "drawRate": 0,
+   "avgPlies": 44.908,
+   "reasons": {
+    "goal": 1000
+   },
+   "whiteScore": 0.502,
+   "ci": [
+    0.47106162688393816,
+    0.5329230655217162
+   ]
+  },
+  "eq-d2": {
+   "n": 2000,
+   "white": 1003,
+   "black": 995,
+   "draw": 2,
+   "drawRate": 0.001,
+   "avgPlies": 40.0275,
+   "reasons": {
+    "goal": 1998,
+    "move-limit": 2
+   },
+   "whiteScore": 0.502,
+   "ci": [
+    0.4801038898127836,
+    0.5238884417168144
+   ]
+  },
+  "eq-d3": {
+   "n": 2000,
+   "white": 962,
+   "black": 1009,
+   "draw": 29,
+   "drawRate": 0.0145,
+   "avgPlies": 42.231,
+   "reasons": {
+    "goal": 1971,
+    "move-limit": 29
+   },
+   "whiteScore": 0.48825,
+   "ci": [
+    0.46638610967076505,
+    0.5101589425928471
+   ]
+  },
+  "eq-d4": {
+   "n": 1000,
+   "white": 463,
+   "black": 504,
+   "draw": 33,
+   "drawRate": 0.033,
+   "avgPlies": 71.051,
+   "reasons": {
+    "move-limit": 33,
+    "goal": 965,
+    "no-moves": 2
+   },
+   "whiteScore": 0.4795,
+   "ci": [
+    0.44867339443851156,
+    0.5104835084035306
+   ]
+  },
+  "skill-d3-d1": {
+   "n": 400,
+   "white": 202,
+   "black": 198,
+   "draw": 0,
+   "drawRate": 0,
+   "avgPlies": 30.595,
+   "reasons": {
+    "goal": 400
+   },
+   "strongScore": 0.98,
+   "ci": [
+    0.9610361296222221,
+    0.9898317354020845
+   ]
+  },
+  "skill-d4-d2": {
+   "n": 400,
+   "white": 196,
+   "black": 204,
+   "draw": 0,
+   "drawRate": 0,
+   "avgPlies": 47.84,
+   "reasons": {
+    "goal": 400
+   },
+   "strongScore": 0.96,
+   "ci": [
+    0.9360172183709143,
+    0.9752311522773793
+   ]
+  },
+  "viableOpenings": 22,
+  "legalOpenings": 22
+ },
+ "search": {
+  "ruleSetsScreened": 163,
+  "generations": 5,
+  "gamesPlayed": 88320,
+  "repo": "https://github.com/T-R3x3r/balanced-game-search"
+ }
+}

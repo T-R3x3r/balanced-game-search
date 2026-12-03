@@ -1,0 +1,12 @@
+{
+  "name": "balanced-game-search",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Parameter search for a balanced two-player board game, with every game trace.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "search": "node search.mjs",
+    "confirm": "node confirm.mjs"
+  }
+}

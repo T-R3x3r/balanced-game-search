@@ -1,0 +1,133 @@
+{
+ "name": "Hexfront",
+ "id": "r4-leader-s011-c0ac-x38c",
+ "rules": {
+  "radius": 4,
+  "win": "leader",
+  "soldier": 17,
+  "captain": 172,
+  "scout": 908,
+  "maxPlies": 160
+ },
+ "description": [
+  "Hexagonal board with 61 cells (5 cells per side). White starts at the bottom and moves first.",
+  "Each side starts with 6 Soldiers in front and 2 Captains, 2 Scouts and 1 Leader behind them. Black's army is White's turned around.",
+  "Soldier: one step to any neighbouring cell; or one diagonal step straight ahead.",
+  "Captain: one step sideways; or one diagonal step (between two neighbouring cells); or slides any distance along the six lines; or a jump: two cells in one direction and one to the side, over any piece.",
+  "Scout: one step sideways; or one diagonal step (between two neighbouring cells); or a jump: two cells in one direction and one to the side, over any piece; or a hop over a neighbouring piece (either colour) to the cell right behind it; or one step to either cell behind.",
+  "Leader: one step to any neighbouring cell.",
+  "A piece captures by moving onto an enemy piece. Sliding pieces stop at the first piece in their way.",
+  "Win by capturing the enemy Leader.",
+  "You also win if your opponent has no legal move. After 160 moves in total the game is a draw."
+ ],
+ "metrics": {
+  "eq-d1": {
+   "n": 2000,
+   "white": 980,
+   "black": 1002,
+   "draw": 18,
+   "drawRate": 0.009,
+   "avgPlies": 45.589,
+   "reasons": {
+    "leader": 1982,
+    "move-limit": 18
+   },
+   "whiteScore": 0.4945,
+   "ci": [
+    0.472619415384223,
+    0.5164016729093827
+   ]
+  },
+  "eq-d2": {
+   "n": 3000,
+   "white": 1299,
+   "black": 1344,
+   "draw": 357,
+   "drawRate": 0.119,
+   "avgPlies": 87.843,
+   "reasons": {
+    "move-limit": 357,
+    "leader": 2643
+   },
+   "whiteScore": 0.4925,
+   "ci": [
+    0.47463077547252536,
+    0.5103884079624469
+   ]
+  },
+  "eq-d3": {
+   "n": 3000,
+   "white": 1419,
+   "black": 1433,
+   "draw": 148,
+   "drawRate": 0.04933333333333333,
+   "avgPlies": 72.53433333333334,
+   "reasons": {
+    "leader": 2852,
+    "move-limit": 148
+   },
+   "whiteScore": 0.49766666666666665,
+   "ci": [
+    0.47978901983285144,
+    0.515550281680251
+   ]
+  },
+  "skill-d2-d1": {
+   "n": 600,
+   "white": 305,
+   "black": 295,
+   "draw": 0,
+   "drawRate": 0,
+   "avgPlies": 32.715,
+   "reasons": {
+    "leader": 600
+   },
+   "strongScore": 0.9783333333333334,
+   "ci": [
+    0.9632853794080659,
+    0.9872950377079462
+   ]
+  },
+  "skill-d3-d1": {
+   "n": 600,
+   "white": 299,
+   "black": 301,
+   "draw": 0,
+   "drawRate": 0,
+   "avgPlies": 20.435,
+   "reasons": {
+    "leader": 600
+   },
+   "strongScore": 0.995,
+   "ci": [
+    0.9854035328577913,
+    0.9982981531472803
+   ]
+  },
+  "skill-d3-d2": {
+   "n": 600,
+   "white": 293,
+   "black": 300,
+   "draw": 7,
+   "drawRate": 0.011666666666666667,
+   "avgPlies": 48.928333333333335,
+   "reasons": {
+    "leader": 593,
+    "move-limit": 7
+   },
+   "strongScore": 0.9725,
+   "ci": [
+    0.9561082451485037,
+    0.9828797278563375
+   ]
+  },
+  "viableOpenings": 40,
+  "legalOpenings": 40
+ },
+ "search": {
+  "ruleSetsScreened": 272,
+  "generations": 8,
+  "gamesPlayed": 149400,
+  "repo": "https://github.com/T-R3x3r/balanced-game-search"
+ }
+}
